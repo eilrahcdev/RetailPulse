@@ -1,0 +1,1869 @@
+{
+  "results": [
+    {
+      "name": "Overview",
+      "width": 1440,
+      "cold": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": {
+          "x": 332,
+          "y": 566,
+          "w": 1076,
+          "h": 164
+        },
+        "overview_charts": {
+          "x": 332,
+          "y": 746,
+          "w": 1076,
+          "h": 646
+        },
+        "panel_products": {
+          "x": 332,
+          "y": 746,
+          "w": 611.65625,
+          "h": 646
+        },
+        "panel_countries": {
+          "x": 975.65625,
+          "y": 746,
+          "w": 432.34375,
+          "h": 556
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": {
+          "x": 332,
+          "y": 566,
+          "w": 1076,
+          "h": 164
+        },
+        "overview_charts": {
+          "x": 332,
+          "y": 746,
+          "w": 1076,
+          "h": 646
+        },
+        "panel_products": {
+          "x": 332,
+          "y": 746,
+          "w": 611.65625,
+          "h": 646
+        },
+        "panel_countries": {
+          "x": 975.65625,
+          "y": 746,
+          "w": 432.34375,
+          "h": 576
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "overview_summary": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "overview_charts": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_products": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_countries": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 20
+        }
+      },
+      "overflow": {
+        "viewport": 1440,
+        "width": 1440,
+        "metrics": [
+          {
+            "w": 290,
+            "s": 290
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          }
+        ]
+      },
+      "warm": {
+        "count": 26,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Sales Analysis",
+      "width": 1440,
+      "cold": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 619.625
+        },
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 619.625
+        },
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_trend": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 1440,
+        "width": 1440,
+        "metrics": [
+          {
+            "w": 314,
+            "s": 314
+          },
+          {
+            "w": 314,
+            "s": 314
+          },
+          {
+            "w": 314,
+            "s": 314
+          }
+        ]
+      },
+      "warm": {
+        "count": 20,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Product Performance",
+      "width": 1440,
+      "cold": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": {
+          "x": 332,
+          "y": 566,
+          "w": 1076,
+          "h": 598
+        },
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": {
+          "x": 332,
+          "y": 566,
+          "w": 1076,
+          "h": 598
+        },
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_products": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 1440,
+        "width": 1440,
+        "metrics": [
+          {
+            "w": 290,
+            "s": 290
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          }
+        ]
+      },
+      "warm": {
+        "count": 18,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Geographic Analysis",
+      "width": 1440,
+      "cold": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": {
+          "x": 332,
+          "y": 566,
+          "w": 1076,
+          "h": 606
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": {
+          "x": 332,
+          "y": 566,
+          "w": 1076,
+          "h": 606
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_countries": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 1440,
+        "width": 1440,
+        "metrics": [
+          {
+            "w": 290,
+            "s": 290
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          }
+        ]
+      },
+      "warm": {
+        "count": 17,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Data Explorer",
+      "width": 1440,
+      "cold": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 802
+        },
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 332,
+          "y": 214,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": {
+          "x": 332,
+          "y": 370,
+          "w": 1076,
+          "h": 798
+        },
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_explorer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": -4
+        }
+      },
+      "overflow": {
+        "viewport": 1440,
+        "width": 1440,
+        "metrics": []
+      },
+      "warm": {
+        "count": 7,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Data Quality Center",
+      "width": 1440,
+      "cold": {
+        "filters": {
+          "x": 332,
+          "y": 334,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 454,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": {
+          "x": 332,
+          "y": 650,
+          "w": 1076,
+          "h": 490
+        }
+      },
+      "loaded": {
+        "filters": {
+          "x": 332,
+          "y": 334,
+          "w": 1076,
+          "h": 104
+        },
+        "kpi_grid": {
+          "x": 332,
+          "y": 454,
+          "w": 1076,
+          "h": 144
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": {
+          "x": 332,
+          "y": 650,
+          "w": 1076,
+          "h": 490
+        }
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_quality_checks": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 1440,
+        "width": 1440,
+        "metrics": [
+          {
+            "w": 290,
+            "s": 290
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 193,
+            "s": 193
+          },
+          {
+            "w": 491,
+            "s": 491
+          },
+          {
+            "w": 491,
+            "s": 491
+          }
+        ]
+      }
+    },
+    {
+      "name": "Overview",
+      "width": 768,
+      "cold": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": {
+          "x": 32,
+          "y": 834,
+          "w": 704,
+          "h": 164
+        },
+        "overview_charts": {
+          "x": 32,
+          "y": 1014,
+          "w": 704,
+          "h": 1234
+        },
+        "panel_products": {
+          "x": 32,
+          "y": 1014,
+          "w": 704,
+          "h": 646
+        },
+        "panel_countries": {
+          "x": 32,
+          "y": 1692,
+          "w": 704,
+          "h": 556
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": {
+          "x": 32,
+          "y": 834,
+          "w": 704,
+          "h": 164
+        },
+        "overview_charts": {
+          "x": 32,
+          "y": 1014,
+          "w": 704,
+          "h": 1234
+        },
+        "panel_products": {
+          "x": 32,
+          "y": 1014,
+          "w": 704,
+          "h": 646
+        },
+        "panel_countries": {
+          "x": 32,
+          "y": 1692,
+          "w": 704,
+          "h": 556
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "overview_summary": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "overview_charts": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_products": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_countries": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 768,
+        "width": 768,
+        "metrics": [
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          }
+        ]
+      },
+      "warm": {
+        "count": 26,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Sales Analysis",
+      "width": 768,
+      "cold": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 619.625
+        },
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 619.625
+        },
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_trend": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 768,
+        "width": 768,
+        "metrics": [
+          {
+            "w": 190,
+            "s": 190
+          },
+          {
+            "w": 190,
+            "s": 190
+          },
+          {
+            "w": 190,
+            "s": 190
+          }
+        ]
+      },
+      "warm": {
+        "count": 20,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Product Performance",
+      "width": 768,
+      "cold": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": {
+          "x": 32,
+          "y": 834,
+          "w": 704,
+          "h": 598
+        },
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": {
+          "x": 32,
+          "y": 834,
+          "w": 704,
+          "h": 598
+        },
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_products": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 768,
+        "width": 768,
+        "metrics": [
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          }
+        ]
+      },
+      "warm": {
+        "count": 18,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Geographic Analysis",
+      "width": 768,
+      "cold": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": {
+          "x": 32,
+          "y": 834,
+          "w": 704,
+          "h": 606
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": {
+          "x": 32,
+          "y": 834,
+          "w": 704,
+          "h": 606
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_countries": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 768,
+        "width": 768,
+        "metrics": [
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          }
+        ]
+      },
+      "warm": {
+        "count": 17,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      },
+      "captureWait": "Waited for all four lazy native metric components to mount before measuring."
+    },
+    {
+      "name": "Data Explorer",
+      "width": 768,
+      "cold": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 839
+        },
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 32,
+          "y": 214,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": {
+          "x": 32,
+          "y": 458,
+          "w": 704,
+          "h": 839
+        },
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_explorer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 768,
+        "width": 768,
+        "metrics": []
+      },
+      "warm": {
+        "count": 7,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Data Quality Center",
+      "width": 768,
+      "cold": {
+        "filters": {
+          "x": 32,
+          "y": 354,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 562,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": {
+          "x": 32,
+          "y": 918,
+          "w": 704,
+          "h": 510
+        }
+      },
+      "loaded": {
+        "filters": {
+          "x": 32,
+          "y": 354,
+          "w": 704,
+          "h": 192
+        },
+        "kpi_grid": {
+          "x": 32,
+          "y": 562,
+          "w": 704,
+          "h": 304
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": {
+          "x": 32,
+          "y": 918,
+          "w": 704,
+          "h": 510
+        }
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_quality_checks": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 768,
+        "width": 768,
+        "metrics": [
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 312,
+            "s": 312
+          },
+          {
+            "w": 305,
+            "s": 305
+          },
+          {
+            "w": 305,
+            "s": 305
+          }
+        ]
+      }
+    },
+    {
+      "name": "Overview",
+      "width": 390,
+      "cold": {
+        "filters": {
+          "x": 16,
+          "y": 254,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 570,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": {
+          "x": 16,
+          "y": 918,
+          "w": 358,
+          "h": 208
+        },
+        "overview_charts": {
+          "x": 16,
+          "y": 1142,
+          "w": 358,
+          "h": 1314
+        },
+        "panel_products": {
+          "x": 16,
+          "y": 1142,
+          "w": 358,
+          "h": 686
+        },
+        "panel_countries": {
+          "x": 16,
+          "y": 1860,
+          "w": 358,
+          "h": 596
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 16,
+          "y": 254,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 570,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": {
+          "x": 16,
+          "y": 918,
+          "w": 358,
+          "h": 208
+        },
+        "overview_charts": {
+          "x": 16,
+          "y": 1142,
+          "w": 358,
+          "h": 1314
+        },
+        "panel_products": {
+          "x": 16,
+          "y": 1142,
+          "w": 358,
+          "h": 686
+        },
+        "panel_countries": {
+          "x": 16,
+          "y": 1860,
+          "w": 358,
+          "h": 596
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "overview_summary": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "overview_charts": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_products": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_countries": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 390,
+        "width": 390,
+        "metrics": [
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          }
+        ]
+      },
+      "warm": {
+        "count": 26,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Sales Analysis",
+      "width": 390,
+      "cold": {
+        "filters": {
+          "x": 16,
+          "y": 254,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": {
+          "x": 16,
+          "y": 570,
+          "w": 358,
+          "h": 767.625
+        },
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 16,
+          "y": 254,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": {
+          "x": 16,
+          "y": 570,
+          "w": 358,
+          "h": 767.625
+        },
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_trend": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 390,
+        "width": 390,
+        "metrics": [
+          {
+            "w": 304,
+            "s": 304
+          },
+          {
+            "w": 304,
+            "s": 304
+          },
+          {
+            "w": 304,
+            "s": 304
+          }
+        ]
+      },
+      "warm": {
+        "count": 20,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Product Performance",
+      "width": 390,
+      "cold": {
+        "filters": {
+          "x": 16,
+          "y": 234,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 550,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": {
+          "x": 16,
+          "y": 898,
+          "w": 358,
+          "h": 638
+        },
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 16,
+          "y": 234,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 550,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": {
+          "x": 16,
+          "y": 898,
+          "w": 358,
+          "h": 638
+        },
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_products": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 390,
+        "width": 390,
+        "metrics": [
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          }
+        ]
+      },
+      "warm": {
+        "count": 18,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Geographic Analysis",
+      "width": 390,
+      "cold": {
+        "filters": {
+          "x": 16,
+          "y": 234,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 550,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": {
+          "x": 16,
+          "y": 898,
+          "w": 358,
+          "h": 646
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 16,
+          "y": 234,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 550,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": {
+          "x": 16,
+          "y": 898,
+          "w": 358,
+          "h": 646
+        },
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_countries": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 390,
+        "width": 390,
+        "metrics": [
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          }
+        ]
+      },
+      "warm": {
+        "count": 17,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Data Explorer",
+      "width": 390,
+      "cold": {
+        "filters": {
+          "x": 16,
+          "y": 254,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": {
+          "x": 16,
+          "y": 570,
+          "w": 358,
+          "h": 1071
+        },
+        "panel_quality_checks": null
+      },
+      "loaded": {
+        "filters": {
+          "x": 16,
+          "y": 254,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": null,
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": {
+          "x": 16,
+          "y": 570,
+          "w": 358,
+          "h": 1071
+        },
+        "panel_quality_checks": null
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_explorer": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 390,
+        "width": 390,
+        "metrics": []
+      },
+      "warm": {
+        "count": 7,
+        "geometryUnchanged": true,
+        "controlsAvailable": true,
+        "static": true
+      }
+    },
+    {
+      "name": "Data Quality Center",
+      "width": 390,
+      "cold": {
+        "filters": {
+          "x": 16,
+          "y": 414,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 674,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": {
+          "x": 16,
+          "y": 1002,
+          "w": 358,
+          "h": 530
+        }
+      },
+      "loaded": {
+        "filters": {
+          "x": 16,
+          "y": 414,
+          "w": 358,
+          "h": 244
+        },
+        "kpi_grid": {
+          "x": 16,
+          "y": 674,
+          "w": 358,
+          "h": 256
+        },
+        "overview_summary": null,
+        "overview_charts": null,
+        "panel_products": null,
+        "panel_countries": null,
+        "panel_trend": null,
+        "panel_explorer": null,
+        "panel_quality_checks": {
+          "x": 16,
+          "y": 1002,
+          "w": 358,
+          "h": 530
+        }
+      },
+      "deltas": {
+        "filters": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "kpi_grid": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "panel_quality_checks": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        }
+      },
+      "overflow": {
+        "viewport": 390,
+        "width": 390,
+        "metrics": [
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 147,
+            "s": 147
+          },
+          {
+            "w": 304,
+            "s": 304
+          },
+          {
+            "w": 304,
+            "s": 304
+          }
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

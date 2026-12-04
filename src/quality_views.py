@@ -1,6 +1,7 @@
 """Native Streamlit presentation of source quality diagnostics."""
 
 import math
+from functools import partial
 
 import streamlit as st
 
@@ -9,14 +10,17 @@ from src.data_quality import (
     QUALITY_RULES, filter_quality_evidence, quality_counts, quality_impact, validate_metrics,
 )
 from src.utils import money, number
+from src.layout import (
+    KPI_COLUMNS, QUALITY_LABELS, EXPLORER_COLUMNS, ROW_HEIGHT, EVIDENCE_HEIGHT, QUALITY_COUNT_HINT,
+)
 
 
 def data_quality_center(frame, evidence):
     impact = quality_impact(frame, evidence)
     with st.container(key="kpi_grid"):
-        for column, (label, value) in zip(st.columns([1.4, 1, 1, 1]), [
-            ("Source rows", impact["source_rows"]), ("Rows with findings", impact["affected_rows"]),
-            ("Excluded / review rows", impact["excluded_rows"]), ("Exact repeats", impact["duplicate_rows"]),
+        for column, (label, value) in zip(st.columns(KPI_COLUMNS), [
+            (QUALITY_LABELS[0], impact["source_rows"]), (QUALITY_LABELS[1], impact["affected_rows"]),
+            (QUALITY_LABELS[2], impact["excluded_rows"]), (QUALITY_LABELS[3], impact["duplicate_rows"]),
         ]):
             column.metric(label, number(value))
     st.caption("A row may trigger several checks. Findings do not automatically invalidate a sale or remove a source record.")
@@ -28,11 +32,11 @@ def data_quality_center(frame, evidence):
         st.header("Quality checks")
         counts = quality_counts(evidence, len(frame))
         st.dataframe(
-            counts, hide_index=True, width="stretch", row_height=32,
+            counts, hide_index=True, width="stretch", row_height=ROW_HEIGHT,
             column_order=["Check", "Severity", "Rows", "Percent", "Interpretation"],
             column_config={"Percent": st.column_config.NumberColumn("Source rows (%)", format="%.2f%%")},
         )
-        st.caption("Each percentage uses all source rows in the chosen scope. Counts overlap and must not be added to estimate affected rows.")
+        st.caption(QUALITY_COUNT_HINT)
 
     with st.container(border=True, key="panel_quality_impact"):
         st.header("Business interpretation")
@@ -48,12 +52,12 @@ def data_quality_center(frame, evidence):
         validation = validate_metrics(frame)
         if validation["Result"].eq("FAIL").any():
             st.error("A metric consistency check failed. Review the affected classifications and source records before interpreting the totals.")
-        st.dataframe(validation, hide_index=True, width="stretch", row_height=32)
+        st.dataframe(validation, hide_index=True, width="stretch", row_height=ROW_HEIGHT)
         st.caption("Consistency checks validate the recorded arithmetic and rules, not issuer authenticity, transaction completeness, or accounting reconciliation.")
 
     with st.container(border=True, key="panel_quality_evidence"):
         st.header("Source evidence")
-        check_column, search_column = st.columns([1, 1.4])
+        check_column, search_column = st.columns(EXPLORER_COLUMNS)
         check = check_column.selectbox(
             "Quality check", ["All checks", *QUALITY_RULES], key="quality_check",
             format_func=lambda code: QUALITY_RULES[code][0] if code in QUALITY_RULES else code,
@@ -74,7 +78,7 @@ def data_quality_center(frame, evidence):
         for column in REQUIRED_COLUMNS:
             display[column] = display[column].astype("string")
         st.dataframe(
-            display, hide_index=True, width="stretch", row_height=32, height=400,
+            display, hide_index=True, width="stretch", row_height=ROW_HEIGHT, height=EVIDENCE_HEIGHT,
             column_order=["SourceRow", "QualityIssues", "InvoiceNo", "StockCode", "InvoiceDate", "Quantity", "UnitPrice", "Description", "CustomerID", "Country", "TransactionType"],
             column_config={
                 "SourceRow": st.column_config.NumberColumn("Workbook row", format="%d"),
@@ -86,6 +90,6 @@ def data_quality_center(frame, evidence):
         )
         st.caption(f"Page {page:,} of {pages:,} · 50 rows per page · Source cells as read by Pandas; workbook row includes the header. No source corrections are written.")
         st.download_button(
-            "Download quality evidence", dataframe_csv(shown[columns]), "retailpulse-quality-evidence.csv",
+            "Download quality evidence", partial(dataframe_csv, shown[columns]), "retailpulse-quality-evidence.csv",
             "text/csv", icon=":material/download:", on_click="ignore",
         )

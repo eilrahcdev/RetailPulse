@@ -1,0 +1,24 @@
+{
+  "pressed": {
+    "transform": "matrix(0.99, 0, 0, 0.99, 0, 1)",
+    "height": 44
+  },
+  "graphic": [
+    {
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "opacity": "1",
+      "transform": "none"
+    }
+  ],
+  "checks": [
+    "Primary action has 44px height and 0.99 press feedback, then opens Sales Analysis",
+    "Enabling reduced motion cancels paused in-progress graphic and restores fully visible bars"
+  ]
+}

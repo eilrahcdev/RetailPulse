@@ -1,0 +1,631 @@
+{
+  "layouts": [
+    {
+      "width": 1920,
+      "pageOverflow": false,
+      "panels": [
+        {
+          "kind": "products",
+          "panel": {
+            "x": 342,
+            "y": 608,
+            "width": 880,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 357,
+            "y": 623,
+            "width": 850,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 357,
+            "y": 691,
+            "width": 850,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 357,
+            "y": 1055,
+            "width": 850,
+            "height": 44,
+            "display": "flex"
+          }
+        },
+        {
+          "kind": "countries",
+          "panel": {
+            "x": 1254,
+            "y": 608,
+            "width": 624,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 1269,
+            "y": 623,
+            "width": 594,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 1269,
+            "y": 691,
+            "width": 594,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 1269,
+            "y": 1055,
+            "width": 594,
+            "height": 44,
+            "display": "flex"
+          }
+        }
+      ],
+      "creditHeight": 93,
+      "clippedMetrics": [],
+      "overflowingRows": 0,
+      "lists": [
+        {
+          "visible": false,
+          "rows": 5
+        },
+        {
+          "visible": false,
+          "rows": 5
+        }
+      ],
+      "countSidebars": 1
+    },
+    {
+      "width": 1536,
+      "pageOverflow": false,
+      "panels": [
+        {
+          "kind": "products",
+          "panel": {
+            "x": 332,
+            "y": 608,
+            "width": 667.65625,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 347,
+            "y": 623,
+            "width": 637.65625,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 347,
+            "y": 691,
+            "width": 637.65625,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 347,
+            "y": 1055,
+            "width": 637.65625,
+            "height": 44,
+            "display": "flex"
+          }
+        },
+        {
+          "kind": "countries",
+          "panel": {
+            "x": 1031.65625,
+            "y": 608,
+            "width": 472.34375,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 1046.65625,
+            "y": 623,
+            "width": 442.34375,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 1046.65625,
+            "y": 691,
+            "width": 442.34375,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 1046.65625,
+            "y": 1055,
+            "width": 442.34375,
+            "height": 44,
+            "display": "flex"
+          }
+        }
+      ],
+      "creditHeight": 93,
+      "clippedMetrics": [],
+      "overflowingRows": 0,
+      "lists": [
+        {
+          "visible": false,
+          "rows": 5
+        },
+        {
+          "visible": false,
+          "rows": 5
+        }
+      ],
+      "countSidebars": 1
+    },
+    {
+      "width": 1440,
+      "pageOverflow": false,
+      "panels": [
+        {
+          "kind": "products",
+          "panel": {
+            "x": 332,
+            "y": 608,
+            "width": 611.65625,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 347,
+            "y": 623,
+            "width": 581.65625,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 347,
+            "y": 691,
+            "width": 581.65625,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 347,
+            "y": 1055,
+            "width": 581.65625,
+            "height": 44,
+            "display": "flex"
+          }
+        },
+        {
+          "kind": "countries",
+          "panel": {
+            "x": 975.65625,
+            "y": 608,
+            "width": 432.34375,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 990.65625,
+            "y": 623,
+            "width": 402.34375,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 990.65625,
+            "y": 691,
+            "width": 402.34375,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 990.65625,
+            "y": 1055,
+            "width": 402.34375,
+            "height": 44,
+            "display": "flex"
+          }
+        }
+      ],
+      "creditHeight": 93,
+      "clippedMetrics": [],
+      "overflowingRows": 0,
+      "lists": [
+        {
+          "visible": false,
+          "rows": 5
+        },
+        {
+          "visible": false,
+          "rows": 5
+        }
+      ],
+      "countSidebars": 1
+    },
+    {
+      "width": 768,
+      "pageOverflow": false,
+      "panels": [
+        {
+          "kind": "products",
+          "panel": {
+            "x": 32,
+            "y": 856,
+            "width": 704,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 47,
+            "y": 871,
+            "width": 674,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 47,
+            "y": 939,
+            "width": 674,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 47,
+            "y": 1303,
+            "width": 674,
+            "height": 44,
+            "display": "flex"
+          }
+        },
+        {
+          "kind": "countries",
+          "panel": {
+            "x": 32,
+            "y": 1394,
+            "width": 704,
+            "height": 506,
+            "display": "flex"
+          },
+          "header": {
+            "x": 47,
+            "y": 1409,
+            "width": 674,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 47,
+            "y": 1477,
+            "width": 674,
+            "height": 300,
+            "display": "block"
+          },
+          "list": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "footer": {
+            "x": 47,
+            "y": 1841,
+            "width": 674,
+            "height": 44,
+            "display": "flex"
+          }
+        }
+      ],
+      "creditHeight": 93,
+      "clippedMetrics": [],
+      "overflowingRows": 0,
+      "lists": [
+        {
+          "visible": false,
+          "rows": 5
+        },
+        {
+          "visible": false,
+          "rows": 5
+        }
+      ],
+      "countSidebars": 1
+    },
+    {
+      "width": 390,
+      "pageOverflow": false,
+      "panels": [
+        {
+          "kind": "products",
+          "panel": {
+            "x": 16,
+            "y": 936,
+            "width": 358,
+            "height": 667.625,
+            "display": "flex"
+          },
+          "header": {
+            "x": 31,
+            "y": 951,
+            "width": 328,
+            "height": 89.625,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "list": {
+            "x": 31,
+            "y": 1052.625,
+            "width": 328,
+            "height": 368,
+            "display": "block"
+          },
+          "footer": {
+            "x": 31,
+            "y": 1484.625,
+            "width": 328,
+            "height": 104,
+            "display": "flex"
+          }
+        },
+        {
+          "kind": "countries",
+          "panel": {
+            "x": 16,
+            "y": 1635.625,
+            "width": 358,
+            "height": 605.9375,
+            "display": "flex"
+          },
+          "header": {
+            "x": 31,
+            "y": 1650.625,
+            "width": 328,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "list": {
+            "x": 31,
+            "y": 1718.625,
+            "width": 328,
+            "height": 339.9375,
+            "display": "block"
+          },
+          "footer": {
+            "x": 31,
+            "y": 2122.5625,
+            "width": 328,
+            "height": 104,
+            "display": "flex"
+          }
+        }
+      ],
+      "creditHeight": 177,
+      "clippedMetrics": [],
+      "overflowingRows": 0,
+      "lists": [
+        {
+          "visible": true,
+          "rows": 5
+        },
+        {
+          "visible": true,
+          "rows": 5
+        }
+      ],
+      "countSidebars": 1
+    },
+    {
+      "width": 320,
+      "pageOverflow": false,
+      "panels": [
+        {
+          "kind": "products",
+          "panel": {
+            "x": 16,
+            "y": 1278,
+            "width": 288,
+            "height": 689.625,
+            "display": "flex"
+          },
+          "header": {
+            "x": 31,
+            "y": 1293,
+            "width": 258,
+            "height": 89.625,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "list": {
+            "x": 31,
+            "y": 1394.625,
+            "width": 258,
+            "height": 390,
+            "display": "block"
+          },
+          "footer": {
+            "x": 31,
+            "y": 1848.625,
+            "width": 258,
+            "height": 104,
+            "display": "flex"
+          }
+        },
+        {
+          "kind": "countries",
+          "panel": {
+            "x": 16,
+            "y": 1999.625,
+            "width": 288,
+            "height": 605.9375,
+            "display": "flex"
+          },
+          "header": {
+            "x": 31,
+            "y": 2014.625,
+            "width": 258,
+            "height": 56,
+            "display": "flex"
+          },
+          "chart": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "display": "block"
+          },
+          "list": {
+            "x": 31,
+            "y": 2082.625,
+            "width": 258,
+            "height": 339.9375,
+            "display": "block"
+          },
+          "footer": {
+            "x": 31,
+            "y": 2486.5625,
+            "width": 258,
+            "height": 104,
+            "display": "flex"
+          }
+        }
+      ],
+      "creditHeight": 177,
+      "clippedMetrics": [],
+      "overflowingRows": 0,
+      "lists": [
+        {
+          "visible": true,
+          "rows": 5
+        },
+        {
+          "visible": true,
+          "rows": 5
+        }
+      ],
+      "countSidebars": 1
+    }
+  ],
+  "checks": [
+    "Ranking control switches Units/Revenue without changing sales KPIs",
+    "Product keyboard picker opens matching sale records, full CSV downloads, Back restores Overview",
+    "Credit action opens Sales Analysis and focuses the recorded-credit section",
+    "Excluded-line action opens filtered review records separately from valid credits",
+    "All six pages still render; returning to Overview retains original totals",
+    "Phone ranked rows retain descriptions/codes and an operable native record picker",
+    "Credit section receives focus and is fully visible in the viewport"
+  ],
+  "errors": [],
+  "issues": [],
+  "metrics": [
+    "£1,509,496.33",
+    "2,769",
+    "£545.14",
+    "754,507"
+  ],
+  "units": {
+    "codes": [
+      "22578",
+      "85099B",
+      "22086",
+      "22197",
+      "23084"
+    ],
+    "values": [
+      5366,
+      5909,
+      7908,
+      12460,
+      14954
+    ]
+  },
+  "expandedTable": {
+    "width": 605.65625,
+    "cardWidth": 667.65625
+  },
+  "download": {
+    "file": "retailpulse-transactions-2011-11-01-2011-11-30.csv",
+    "bytes": 33075,
+    "lines": 261
+  },
+  "creditFocus": {
+    "top": 468.625,
+    "bottom": 939.625,
+    "focused": "Returns & cancellations",
+    "scrollTop": 960,
+    "maxScroll": 964,
+    "viewportHeight": 1080
+  },
+  "excludedTypes": "Transaction types\n\nExcluded / review"
+}

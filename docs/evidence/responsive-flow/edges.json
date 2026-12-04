@@ -1,0 +1,39 @@
+{
+  "checks": [
+    "Once-loaded stylesheet preserves desktop spacing, card radius, and cascade priority",
+    "Actual pending navigation shows a bounded activity sweep and destination label without copied form groups",
+    "Enabling reduced motion cancels an in-flight entrance and restores the final view",
+    "Reduced motion also removes departure and activity motion while work is pending",
+    "Resizing during navigation clears the pending viewport and restores controls",
+    "Refresh retains the branded startup handoff, favicon, and phone spacing"
+  ],
+  "errors": [],
+  "desktop": {
+    "padding": "72px 32px 32px",
+    "panelRadius": "16px",
+    "stylesheetAfterEmotion": true
+  },
+  "waiting": {
+    "label": "\"Opening Sales Analysis…\"",
+    "labelBottom": "20px",
+    "opacity": "0.72",
+    "transform": "matrix(1, 0, 0, 1, -4, 0)",
+    "activity": "rp-page-activity",
+    "activityIterations": "3",
+    "formNames": 0
+  },
+  "paused": {
+    "duration": 800,
+    "frames": [
+      {
+        "opacity": "0.6",
+        "transform": "translateX(8px)"
+      },
+      {
+        "opacity": "1",
+        "transform": "translateX(0px)"
+      }
+    ]
+  },
+  "phonePadding": "72px 16px 16px"
+}

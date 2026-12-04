@@ -1,0 +1,3817 @@
+[
+  {
+    "page": "Sales Analysis",
+    "firstFrameMs": 62,
+    "serverRunningMs": 223,
+    "destinationTitleMs": 388,
+    "finishedMs": 1484,
+    "revealMs": 1308,
+    "maxFrameGap": 275,
+    "frames": [
+      {
+        "t": 62,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 130,
+        "gap": 68,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 176,
+        "gap": 46,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 223,
+        "gap": 47,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 388,
+        "gap": 165,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 440,
+        "gap": 52,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 444,
+        "gap": 4,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 461,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 544,
+        "gap": 83,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 550,
+        "gap": 6,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 552,
+        "gap": 2,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 613,
+        "gap": 61,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 619,
+        "gap": 7,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 894,
+        "gap": 275,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 968,
+        "gap": 74,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1101,
+        "gap": 133,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1195,
+        "gap": 94,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1253,
+        "gap": 58,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1308,
+        "gap": 56,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1373,
+        "gap": 65,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.589532,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1382,
+        "gap": 9,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0652668,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1391,
+        "gap": 9,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0288401,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1432,
+        "gap": 41,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0111114,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1437,
+        "gap": 6,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000700062,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1450,
+        "gap": 13,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0000324938,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1468,
+        "gap": 17,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Sales Analysis"
+      }
+    ]
+  },
+  {
+    "page": "Product Performance",
+    "firstFrameMs": 41,
+    "serverRunningMs": 148,
+    "destinationTitleMs": 230,
+    "finishedMs": 1586,
+    "revealMs": 1403,
+    "maxFrameGap": 443,
+    "frames": [
+      {
+        "t": 41,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 51,
+        "gap": 9,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 79,
+        "gap": 28,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 101,
+        "gap": 22,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 148,
+        "gap": 48,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 163,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 230,
+        "gap": 67,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 249,
+        "gap": 18,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 276,
+        "gap": 27,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 279,
+        "gap": 4,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 315,
+        "gap": 36,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 327,
+        "gap": 12,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 374,
+        "gap": 48,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 377,
+        "gap": 2,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 385,
+        "gap": 9,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 402,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 419,
+        "gap": 18,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 435,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 452,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 649,
+        "gap": 197,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 805,
+        "gap": 156,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1247,
+        "gap": 443,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1324,
+        "gap": 76,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1354,
+        "gap": 31,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1358,
+        "gap": 4,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1368,
+        "gap": 10,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1384,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1403,
+        "gap": 18,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1418,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.589596,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1435,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.30135,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1451,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.143586,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1468,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0662229,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1484,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.028542,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1501,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0111134,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1518,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00349901,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1534,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000691869,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1551,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0000315435,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 1569,
+        "gap": 18,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Product Performance"
+      }
+    ]
+  },
+  {
+    "page": "Geographic Analysis",
+    "firstFrameMs": 33,
+    "serverRunningMs": 81,
+    "destinationTitleMs": 198,
+    "finishedMs": 1325,
+    "revealMs": 1143,
+    "maxFrameGap": 382,
+    "frames": [
+      {
+        "t": 33,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 41,
+        "gap": 8,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 65,
+        "gap": 24,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 81,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 113,
+        "gap": 31,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 127,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Product Performance"
+      },
+      {
+        "t": 198,
+        "gap": 71,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 225,
+        "gap": 27,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 251,
+        "gap": 26,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 253,
+        "gap": 2,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 267,
+        "gap": 14,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 283,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 314,
+        "gap": 32,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 324,
+        "gap": 9,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 340,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 357,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 374,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 390,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 412,
+        "gap": 22,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 424,
+        "gap": 12,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 440,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 570,
+        "gap": 130,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 609,
+        "gap": 39,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 991,
+        "gap": 382,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1072,
+        "gap": 81,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1084,
+        "gap": 12,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1090,
+        "gap": 6,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1107,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1123,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1143,
+        "gap": 20,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1157,
+        "gap": 14,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.585251,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1173,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.300032,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1190,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.142921,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1207,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0658996,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1223,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0286899,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1240,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0111121,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1257,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00333452,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1273,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000691701,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1290,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000030565,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 1309,
+        "gap": 18,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Geographic Analysis"
+      }
+    ]
+  },
+  {
+    "page": "Data Explorer",
+    "firstFrameMs": 35,
+    "serverRunningMs": 117,
+    "destinationTitleMs": 343,
+    "finishedMs": 1719,
+    "revealMs": 1549,
+    "maxFrameGap": 86,
+    "frames": [
+      {
+        "t": 35,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 44,
+        "gap": 9,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 75,
+        "gap": 32,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 81,
+        "gap": 6,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 87,
+        "gap": 6,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 102,
+        "gap": 15,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 117,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 153,
+        "gap": 36,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 165,
+        "gap": 12,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 182,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 199,
+        "gap": 18,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 216,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 232,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 279,
+        "gap": 47,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Geographic Analysis"
+      },
+      {
+        "t": 343,
+        "gap": 64,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 371,
+        "gap": 29,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 404,
+        "gap": 33,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 409,
+        "gap": 5,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 420,
+        "gap": 11,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 450,
+        "gap": 30,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 450,
+        "gap": 1,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 465,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 488,
+        "gap": 23,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 574,
+        "gap": 86,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 636,
+        "gap": 62,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 714,
+        "gap": 78,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 761,
+        "gap": 47,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 773,
+        "gap": 11,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 780,
+        "gap": 8,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 782,
+        "gap": 1,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 830,
+        "gap": 48,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 838,
+        "gap": 8,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 867,
+        "gap": 29,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 882,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 898,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 915,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 932,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 948,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 965,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 985,
+        "gap": 20,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 998,
+        "gap": 13,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1015,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1032,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1048,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1065,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1082,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1098,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1117,
+        "gap": 19,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1132,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1148,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1165,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1184,
+        "gap": 19,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1198,
+        "gap": 14,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1215,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1231,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1248,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1265,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1282,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1299,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1353,
+        "gap": 55,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1355,
+        "gap": 2,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1365,
+        "gap": 10,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1382,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1400,
+        "gap": 19,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1422,
+        "gap": 22,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1467,
+        "gap": 44,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1486,
+        "gap": 19,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1486,
+        "gap": 1,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1498,
+        "gap": 12,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1515,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1532,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1549,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.593983,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1565,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.307923,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1581,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.146242,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1598,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0671917,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1618,
+        "gap": 20,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0291546,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1632,
+        "gap": 14,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0114634,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1648,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00361252,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1665,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000735111,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1682,
+        "gap": 18,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0000261099,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 1699,
+        "gap": 17,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Data Explorer"
+      }
+    ]
+  },
+  {
+    "page": "Data Quality Center",
+    "firstFrameMs": 53,
+    "serverRunningMs": 193,
+    "destinationTitleMs": 342,
+    "finishedMs": 2561,
+    "revealMs": 2316,
+    "maxFrameGap": 175,
+    "frames": [
+      {
+        "t": 53,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 72,
+        "gap": 19,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 131,
+        "gap": 60,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 139,
+        "gap": 8,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 168,
+        "gap": 29,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 193,
+        "gap": 25,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 250,
+        "gap": 57,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 259,
+        "gap": 9,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 321,
+        "gap": 61,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 332,
+        "gap": 12,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Explorer"
+      },
+      {
+        "t": 342,
+        "gap": 10,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 348,
+        "gap": 6,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 363,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 388,
+        "gap": 25,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 395,
+        "gap": 8,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 424,
+        "gap": 29,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 429,
+        "gap": 5,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 446,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 473,
+        "gap": 27,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 648,
+        "gap": 175,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 679,
+        "gap": 31,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 781,
+        "gap": 102,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 817,
+        "gap": 36,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 827,
+        "gap": 11,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 835,
+        "gap": 8,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 846,
+        "gap": 11,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 862,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 894,
+        "gap": 32,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 900,
+        "gap": 6,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 917,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 934,
+        "gap": 18,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 946,
+        "gap": 12,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 967,
+        "gap": 21,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 980,
+        "gap": 13,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1000,
+        "gap": 20,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1017,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1049,
+        "gap": 33,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1051,
+        "gap": 2,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1062,
+        "gap": 11,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1090,
+        "gap": 28,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1118,
+        "gap": 28,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1186,
+        "gap": 68,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1212,
+        "gap": 27,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1240,
+        "gap": 27,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1260,
+        "gap": 20,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1266,
+        "gap": 6,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1267,
+        "gap": 1,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1279,
+        "gap": 12,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1296,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1312,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1328,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1345,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1362,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1378,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1395,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1412,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1428,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1446,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1462,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1479,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1496,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1517,
+        "gap": 21,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1530,
+        "gap": 13,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1551,
+        "gap": 21,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1562,
+        "gap": 11,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1578,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1595,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1612,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1628,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1645,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1662,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1678,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1695,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1712,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1728,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1745,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1762,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1778,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1795,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1812,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1829,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1846,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1862,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1879,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1895,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1912,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1928,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1945,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1962,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1979,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 1995,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2012,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2029,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2048,
+        "gap": 20,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2062,
+        "gap": 13,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2079,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2097,
+        "gap": 19,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2112,
+        "gap": 15,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2128,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2145,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2166,
+        "gap": 21,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2244,
+        "gap": 78,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2269,
+        "gap": 25,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2270,
+        "gap": 1,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2278,
+        "gap": 8,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2295,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2316,
+        "gap": 20,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2329,
+        "gap": 13,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.586368,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2345,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.300703,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2362,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.143913,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2378,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0660642,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2396,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0284668,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2412,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0110108,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2429,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00348512,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2445,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000679337,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2462,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0000320309,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 2481,
+        "gap": 19,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Data Quality Center"
+      }
+    ]
+  },
+  {
+    "page": "Sales Overview",
+    "firstFrameMs": 23,
+    "serverRunningMs": 125,
+    "destinationTitleMs": 224,
+    "finishedMs": 1110,
+    "revealMs": 931,
+    "maxFrameGap": 162,
+    "frames": [
+      {
+        "t": 23,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 32,
+        "gap": 8,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 62,
+        "gap": 31,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 64,
+        "gap": 2,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 82,
+        "gap": 18,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 125,
+        "gap": 43,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 164,
+        "gap": 39,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 167,
+        "gap": 3,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Data Quality Center"
+      },
+      {
+        "t": 224,
+        "gap": 57,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 246,
+        "gap": 22,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 281,
+        "gap": 34,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 392,
+        "gap": 111,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 419,
+        "gap": 28,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 471,
+        "gap": 52,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 583,
+        "gap": 112,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 744,
+        "gap": 162,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 802,
+        "gap": 58,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 870,
+        "gap": 68,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 876,
+        "gap": 6,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 877,
+        "gap": 1,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 893,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 910,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 931,
+        "gap": 21,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 943,
+        "gap": 12,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.587658,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 960,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.300187,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 977,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.143651,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 993,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0659376,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1010,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0285571,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1027,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0110518,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1044,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00347404,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1060,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00068433,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1077,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000030679,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1095,
+        "gap": 18,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Sales Overview"
+      }
+    ]
+  },
+  {
+    "page": "Sales Analysis",
+    "firstFrameMs": 42,
+    "serverRunningMs": 127,
+    "destinationTitleMs": 230,
+    "finishedMs": 1411,
+    "revealMs": 1224,
+    "maxFrameGap": 175,
+    "frames": [
+      {
+        "t": 42,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 51,
+        "gap": 9,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 54,
+        "gap": 3,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 79,
+        "gap": 26,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 92,
+        "gap": 13,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 127,
+        "gap": 35,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 137,
+        "gap": 10,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 230,
+        "gap": 93,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 252,
+        "gap": 22,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 260,
+        "gap": 9,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 279,
+        "gap": 19,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 328,
+        "gap": 49,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 367,
+        "gap": 40,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 370,
+        "gap": 3,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 375,
+        "gap": 5,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 409,
+        "gap": 35,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 544,
+        "gap": 134,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 552,
+        "gap": 8,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 554,
+        "gap": 2,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 570,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 624,
+        "gap": 53,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 799,
+        "gap": 175,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 824,
+        "gap": 25,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 949,
+        "gap": 126,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1010,
+        "gap": 61,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1059,
+        "gap": 49,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1153,
+        "gap": 94,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1189,
+        "gap": 36,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1195,
+        "gap": 6,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1224,
+        "gap": 29,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1238,
+        "gap": 14,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.586797,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1254,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.300962,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1270,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.144044,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1287,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0661276,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1303,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0286476,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1320,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0111616,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1337,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00349067,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1353,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000697774,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1370,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0000322273,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 1388,
+        "gap": 18,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Sales Analysis"
+      }
+    ]
+  },
+  {
+    "page": "Sales Overview",
+    "firstFrameMs": 22,
+    "serverRunningMs": 110,
+    "destinationTitleMs": 206,
+    "finishedMs": 1414,
+    "revealMs": 1223,
+    "maxFrameGap": 279,
+    "frames": [
+      {
+        "t": 22,
+        "gap": 0,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 31,
+        "gap": 9,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 57,
+        "gap": 26,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 58,
+        "gap": 1,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 79,
+        "gap": 21,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 110,
+        "gap": 32,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 134,
+        "gap": 23,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 142,
+        "gap": 9,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Analysis"
+      },
+      {
+        "t": 206,
+        "gap": 64,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 223,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 228,
+        "gap": 5,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 238,
+        "gap": 10,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 254,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 271,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 331,
+        "gap": 61,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 341,
+        "gap": 9,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 351,
+        "gap": 11,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 354,
+        "gap": 2,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 371,
+        "gap": 17,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 387,
+        "gap": 16,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 572,
+        "gap": 185,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 679,
+        "gap": 107,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 957,
+        "gap": 279,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1057,
+        "gap": 100,
+        "state": "running",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1133,
+        "gap": 77,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1154,
+        "gap": 21,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1155,
+        "gap": 1,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1170,
+        "gap": 15,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1187,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "waiting",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1223,
+        "gap": 36,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 1,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1239,
+        "gap": 16,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.58811,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1259,
+        "gap": 20,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.297885,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1271,
+        "gap": 12,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.143136,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1288,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.065688,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1304,
+        "gap": 15,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0285887,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1320,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0110661,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1337,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.00347985,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1354,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.000686084,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1370,
+        "gap": 17,
+        "state": "notRunning",
+        "phase": "revealing",
+        "coverOpacity": 0.0000308793,
+        "coverTransform": "none",
+        "title": "Sales Overview"
+      },
+      {
+        "t": 1389,
+        "gap": 19,
+        "state": "notRunning",
+        "coverOpacity": null,
+        "coverTransform": null,
+        "title": "Sales Overview"
+      }
+    ]
+  }
+]

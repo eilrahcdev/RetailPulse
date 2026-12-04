@@ -3,8 +3,9 @@ import pytest
 
 from src.data_processing import clean_transactions, filter_transactions
 from src.metrics import (
-    change_percent, comparison_is_available, country_summary, daily_sales,
-    period_summary, previous_period, product_summary, return_summary, sales_metrics,
+    aligned_sales_series, change_percent, comparison_is_available, country_summary, daily_sales,
+    period_comparison, period_summary, previous_period, product_summary, return_summary, sales_metrics,
+    sales_series,
 )
 
 
@@ -79,3 +80,54 @@ def test_monthly_orders_are_unique_invoices_not_sum_of_daily_counts(raw_transact
     result = period_summary(clean_transactions(raw_transactions))
     assert result.Orders.iloc[0] == 2
     assert result.AOV.iloc[0] == 28.5
+
+
+def test_grouped_series_recomputes_orders_and_aov_with_partial_coverage(raw_transactions):
+    raw_transactions.loc[1, "InvoiceDate"] = "2011-01-02 09:00"
+    result = sales_series(clean_transactions(raw_transactions), "2011-01-01", "2011-01-04", "Monthly")
+    assert result.Revenue.tolist() == [57]
+    assert result.Orders.tolist() == [2]
+    assert result.AOV.tolist() == [28.5]
+    assert result.Coverage.tolist() == ["Partial"]
+    assert result.From.iloc[0] == pd.Timestamp("2011-01-01")
+    assert result.To.iloc[0] == pd.Timestamp("2011-01-04")
+
+
+def test_no_order_buckets_have_blank_aov_instead_of_zero(transactions):
+    result = sales_series(transactions, "2011-01-01", "2011-01-04")
+    assert result.Revenue.tolist() == [45, 12, 0, 0]
+    assert result.AOV.iloc[:2].tolist() == [45, 12]
+    assert result.AOV.iloc[2:].isna().all()
+    assert result.Coverage.eq("Full").all()
+
+
+def test_aligned_weekly_comparison_counts_invoices_after_alignment(raw_transactions):
+    raw_transactions.loc[1, "InvoiceDate"] = "2011-01-02 09:00"
+    prior = clean_transactions(raw_transactions)
+    result = aligned_sales_series(prior, "2011-01-05", "2011-01-08", "Weekly")
+    assert result.Revenue.tolist() == [57]
+    assert result.Orders.tolist() == [2]
+    assert result.AOV.tolist() == [28.5]
+    assert result.Period.iloc[0] == pd.Timestamp("2011-01-03")
+    assert prior.InvoiceDate.min() == pd.Timestamp("2011-01-01 09:00")
+
+
+def test_comparison_distinguishes_missing_coverage_from_zero_baselines(transactions):
+    unavailable = period_comparison(transactions, None)
+    assert unavailable["Previous period"].isna().all()
+    assert unavailable["Change"].isna().all()
+    zero_prior = period_comparison(transactions, transactions.iloc[:0])
+    assert zero_prior["Previous period"].eq(0).all()
+    assert zero_prior["Change (%)"].isna().all()
+    assert zero_prior["Change"].tolist() == [57, 2, 28.5, 8]
+
+
+def test_trend_chart_units_and_missing_aov_are_metric_specific(transactions):
+    from src.charts import sales_trend_chart
+
+    orders = sales_trend_chart(transactions, "2011-01-01", "2011-01-04", measure="Orders")
+    assert orders.data[-1].y.tolist() == [1, 1, 0, 0]
+    assert not orders.layout.yaxis.tickprefix
+    aov = sales_trend_chart(transactions, "2011-01-01", "2011-01-04", measure="AOV")
+    assert aov.layout.yaxis.tickprefix == "£"
+    assert pd.isna(aov.data[-1].y[2])

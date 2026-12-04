@@ -1,0 +1,354 @@
+{
+  "checks": [
+    "Five finite graphic animations on first destination mount; every part settles within 280ms; decorative semantics",
+    "Button hover interpolates three distinct color samples through a fixed gradient and has no spatial hop",
+    "Country selection changes real revenue; Reset restores original totals without graphic replay; menu retains trigger-edge entry",
+    "Pointer navigation moves one shared indicator; graphic runs once per destination; trend disclosure opens and closes",
+    "All six destinations at 1440, 768, 375 and 320px: no page overflow, clipped metric text, offscreen graphic or exceptions; mobile drawer opens and closes",
+    "Arrow-key navigation and keyboard menus are immediate; marker remains aligned with selected radio",
+    "Reduced motion suppresses graphic, marker travel and menu transitions",
+    "Slowed graphic inspected in flight; keyboard input cancels current graphic and reveals its settled state",
+    "No JavaScript page errors or console errors"
+  ],
+  "pages": [
+    {
+      "width": 1440,
+      "name": "Overview",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 1440,
+      "name": "Sales Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 1440,
+      "name": "Product Performance",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 1440,
+      "name": "Geographic Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 1440,
+      "name": "Data Explorer",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 1440,
+      "name": "Data Quality Center",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 768,
+      "name": "Overview",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 768,
+      "name": "Sales Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 768,
+      "name": "Product Performance",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 768,
+      "name": "Geographic Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 768,
+      "name": "Data Explorer",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 768,
+      "name": "Data Quality Center",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 375,
+      "name": "Overview",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 375,
+      "name": "Sales Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 375,
+      "name": "Product Performance",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 375,
+      "name": "Geographic Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 375,
+      "name": "Data Explorer",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 375,
+      "name": "Data Quality Center",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 320,
+      "name": "Overview",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 320,
+      "name": "Sales Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 320,
+      "name": "Product Performance",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 320,
+      "name": "Geographic Analysis",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 320,
+      "name": "Data Explorer",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    },
+    {
+      "width": 320,
+      "name": "Data Quality Center",
+      "overflow": false,
+      "graphicInside": true,
+      "indicatorCount": 1,
+      "clippedValues": [],
+      "exceptions": 0
+    }
+  ],
+  "errors": [],
+  "metrics": [
+    "£1,509,496.33",
+    "2,769",
+    "£545.14",
+    "754,507"
+  ],
+  "initialMotion": [
+    {
+      "kind": "graphic",
+      "frames": [
+        {
+          "transform": "scaleY(0.85)",
+          "opacity": 0.65
+        },
+        {
+          "transform": "scaleY(1)",
+          "opacity": 1
+        }
+      ],
+      "options": {
+        "duration": 220,
+        "delay": 0,
+        "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "fill": "backwards"
+      },
+      "scene": "Overview"
+    },
+    {
+      "kind": "graphic",
+      "frames": [
+        {
+          "transform": "scaleY(0.85)",
+          "opacity": 0.65
+        },
+        {
+          "transform": "scaleY(1)",
+          "opacity": 1
+        }
+      ],
+      "options": {
+        "duration": 220,
+        "delay": 30,
+        "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "fill": "backwards"
+      },
+      "scene": "Overview"
+    },
+    {
+      "kind": "graphic",
+      "frames": [
+        {
+          "transform": "scaleY(0.85)",
+          "opacity": 0.65
+        },
+        {
+          "transform": "scaleY(1)",
+          "opacity": 1
+        }
+      ],
+      "options": {
+        "duration": 220,
+        "delay": 60,
+        "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "fill": "backwards"
+      },
+      "scene": "Overview"
+    },
+    {
+      "kind": "graphic",
+      "frames": [
+        {
+          "transform": "scaleX(0.65)",
+          "opacity": 0.3
+        },
+        {
+          "transform": "scaleX(1)",
+          "opacity": 0.65
+        }
+      ],
+      "options": {
+        "duration": 220,
+        "delay": 30,
+        "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "fill": "backwards"
+      },
+      "scene": "Overview"
+    },
+    {
+      "kind": "graphic",
+      "frames": [
+        {
+          "transform": "scale(0.9)",
+          "opacity": 0
+        },
+        {
+          "transform": "scale(1)",
+          "opacity": 1
+        }
+      ],
+      "options": {
+        "duration": 220,
+        "delay": 60,
+        "easing": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "fill": "backwards"
+      },
+      "scene": "Overview"
+    }
+  ],
+  "hover": {
+    "colors": [
+      "rgb(245, 247, 253)",
+      "rgb(235, 241, 255)",
+      "rgb(233, 239, 255)"
+    ],
+    "gradient": "linear-gradient(160deg, color(srgb 1 1 1 / 0.9), color(srgb 1 1 1 / 0.15))",
+    "transform": "none"
+  },
+  "pressed": "matrix(0.990007, 0, 0, 0.990007, 0, 0.999312)",
+  "menu": {
+    "duration": "0.22s, 0.22s",
+    "origin": "0px 0px"
+  }
+}

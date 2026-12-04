@@ -5,6 +5,7 @@ import pandas as pd
 
 from src.data_processing import SALE
 from src.drilldowns import bar_target, revenue_target
+from src.layout import BAR_DRILLDOWN_HINT, TREND_DRILLDOWN_HINT
 
 
 def open_records(target):
@@ -16,6 +17,7 @@ def open_records(target):
         "products": list(st.session_state.get("products", [])),
         "source_id": st.session_state.get("source_id"),
         "aggregation": st.session_state.get("revenue_aggregation", "Daily"),
+        "metric": st.session_state.get("sales_metric", "Revenue"),
         "ranking": st.session_state.get("product_ranking", "Revenue"),
         "exclude_duplicates": st.session_state.get("exclude_duplicates", False),
     }
@@ -42,6 +44,7 @@ def return_to_chart():
         st.session_state["countries"] = origin["countries"]
         st.session_state["products"] = origin["products"]
         st.session_state["revenue_aggregation"] = origin["aggregation"]
+        st.session_state["sales_metric"] = origin.get("metric", "Revenue")
         st.session_state["product_ranking"] = origin["ranking"]
         st.session_state["exclude_duplicates"] = origin["exclude_duplicates"]
         st.session_state["transaction_page"] = 1
@@ -77,10 +80,10 @@ def selected_target(figure, kind, point, aggregation="Daily"):
     return bar_target(kind, point, figure.data[0].y, *dates, countries, products)
 
 
-def chart_selection(figure, kind, event, key, aggregation="Daily"):
+def chart_selection(figure, kind, event, key, aggregation="Daily", show_hint=True):
     points = event.get("selection", {}).get("points", [])
-    st.caption("Select one current-period point on the solid line, then inspect its records." if kind == "revenue"
-               else "Select one bar, then inspect its matching positive-sales records.")
+    if show_hint:
+        st.caption(TREND_DRILLDOWN_HINT if kind == "revenue" else BAR_DRILLDOWN_HINT)
     if not points:
         return
     if len(points) != 1:
@@ -97,9 +100,17 @@ def chart_selection(figure, kind, event, key, aggregation="Daily"):
 def keyboard_picker(figure, kind, key, aggregation="Daily"):
     """Provide the same navigation without requiring mouse access to Plotly."""
     values = list(figure.data[-1].x) if kind == "revenue" else list(figure.data[0].y)
+    descriptions = {str(code): str(description) for description, code in figure.data[0].customdata} if kind == "product" else {}
+    def label(value):
+        if value is None:
+            return "Choose a plotted value"
+        if kind == "revenue":
+            return pd.Timestamp(value).strftime("%d %b %Y")
+        if kind == "product":
+            return f"{descriptions[str(value)]} ({value})"
+        return str(value)
     choice = st.selectbox("Record drilldown", [None, *values],
-                          format_func=lambda value: "Choose a plotted value" if value is None else
-                          pd.Timestamp(value).strftime("%d %b %Y") if kind == "revenue" else str(value),
+                          format_func=label,
                           key=f"record_picker_{key}")
     if choice is None:
         return

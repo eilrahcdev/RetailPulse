@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "colorScheme": "dark",
+      "action": "startup",
+      "genericSkeletonDisplay": "none",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ]
+    },
+    {
+      "colorScheme": "dark",
+      "action": "refresh",
+      "genericSkeletonDisplay": "none",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ],
+      "navigation": "Sales Analysis opened"
+    },
+    {
+      "colorScheme": "light",
+      "action": "startup",
+      "genericSkeletonDisplay": "none",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ]
+    },
+    {
+      "colorScheme": "light",
+      "action": "refresh",
+      "genericSkeletonDisplay": "none",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ],
+      "navigation": "Sales Analysis opened"
+    }
+  ],
+  "errors": []
+}

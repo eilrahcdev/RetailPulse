@@ -1,0 +1,15 @@
+{
+  "url": "http://localhost:8501",
+  "pageFlowLoaded": true,
+  "waterRippleObserved": true,
+  "sidebarMarkerAbsent": true,
+  "horizontalSweepAbsent": true,
+  "switchToSalesAndBack": true,
+  "baseline": [
+    "£1,509,496.33",
+    "2,769",
+    "£545.14",
+    "754,507"
+  ],
+  "errors": []
+}

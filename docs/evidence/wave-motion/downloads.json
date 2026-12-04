@@ -1,0 +1,120 @@
+{
+  "downloads": [
+    {
+      "name": "Download product performance",
+      "file": "retailpulse-products.csv",
+      "bytes": 147569,
+      "rows": 2939,
+      "columns": [
+        "StockCode",
+        "Description",
+        "Revenue",
+        "Units",
+        "Orders"
+      ],
+      "reruns": 0
+    },
+    {
+      "name": "Download country performance",
+      "file": "retailpulse-countries.csv",
+      "bytes": 1055,
+      "rows": 23,
+      "columns": [
+        "Country",
+        "Revenue",
+        "Orders",
+        "Units",
+        "Share"
+      ],
+      "reruns": 0
+    },
+    {
+      "name": "Download period comparison",
+      "file": "retailpulse-period-comparison.csv",
+      "bytes": 349,
+      "rows": 4,
+      "columns": [
+        "Metric",
+        "Selected period",
+        "Previous period",
+        "Change",
+        "Change (%)"
+      ],
+      "reruns": 0
+    },
+    {
+      "name": "Download sales breakdown",
+      "file": "retailpulse-sales-breakdown.csv",
+      "bytes": 2664,
+      "rows": 30,
+      "columns": [
+        "Period",
+        "Revenue",
+        "Orders",
+        "Units",
+        "AOV",
+        "From",
+        "To",
+        "Coverage",
+        "Previous Revenue (aligned)"
+      ],
+      "reruns": 0
+    },
+    {
+      "name": "Download monthly credits",
+      "file": "retailpulse-monthly-credits.csv",
+      "bytes": 74,
+      "rows": 1,
+      "columns": [
+        "Period",
+        "CreditValue",
+        "CreditInvoices",
+        "Lines"
+      ],
+      "reruns": 0
+    },
+    {
+      "name": "Download filtered transactions",
+      "file": "retailpulse-transactions-2011-11-01-2011-11-30.csv",
+      "bytes": 9715930,
+      "rows": 84711,
+      "columns": [
+        "InvoiceNo",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country",
+        "Revenue",
+        "TransactionType",
+        "IsExactDuplicate",
+        "ExclusionReason",
+        "SourceRow"
+      ],
+      "reruns": 0
+    },
+    {
+      "name": "Download quality evidence",
+      "file": "retailpulse-quality-evidence.csv",
+      "bytes": 16596723,
+      "rows": 140345,
+      "columns": [
+        "SourceRow",
+        "InvoiceNo",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country",
+        "TransactionType",
+        "QualityIssues"
+      ],
+      "reruns": 0
+    }
+  ],
+  "errors": []
+}

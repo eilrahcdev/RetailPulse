@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "action": "startup",
+      "initial": "./retailpulse-favicon.png?v=5fd807036294",
+      "loaded": "http://127.0.0.1:8501/media/361c84a9b33f0e0375e374f1dff1a1e4.png",
+      "initialPngMatchesLogo": true,
+      "fallbackPngMatchesLogo": true,
+      "cachedDefaultResetCorrected": true
+    },
+    {
+      "action": "refresh",
+      "initial": "./retailpulse-favicon.png?v=5fd807036294",
+      "loaded": "http://127.0.0.1:8501/media/361c84a9b33f0e0375e374f1dff1a1e4.png",
+      "initialPngMatchesLogo": true,
+      "fallbackPngMatchesLogo": true,
+      "cachedDefaultResetCorrected": true
+    }
+  ],
+  "faviconEvents": [],
+  "errors": []
+}

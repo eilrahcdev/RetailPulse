@@ -1,0 +1,308 @@
+{
+  "errors": [],
+  "pages": [
+    {
+      "width": 1440,
+      "name": "Overview",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 1440,
+      "name": "Sales Analysis",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 1440,
+      "name": "Product Performance",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 1440,
+      "name": "Geographic Analysis",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 1440,
+      "name": "Data Explorer",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 1440,
+      "name": "Data Quality Center",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 768,
+      "name": "Overview",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 768,
+      "name": "Sales Analysis",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 768,
+      "name": "Product Performance",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 768,
+      "name": "Geographic Analysis",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 768,
+      "name": "Data Explorer",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 768,
+      "name": "Data Quality Center",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "30px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 375,
+      "name": "Overview",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "26px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 375,
+      "name": "Sales Analysis",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "26px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 375,
+      "name": "Product Performance",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "26px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 375,
+      "name": "Geographic Analysis",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "26px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 375,
+      "name": "Data Explorer",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "26px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    },
+    {
+      "width": 375,
+      "name": "Data Quality Center",
+      "overflow": false,
+      "exceptions": 0,
+      "bars": 3,
+      "titleSize": "26px",
+      "clippedValues": [],
+      "graphicOutsideHeader": false
+    }
+  ],
+  "checks": [
+    "Decorative brand bars actually transition on initial mount and settle",
+    "Pointer hover lifts and pressing depresses Reset",
+    "Country filter/reset and revenue disclosure work with motion",
+    "Arrow-key navigation is immediate and suppresses header/brand motion",
+    "Keyboard menu opening has no motion",
+    "Reduced motion stops brand, headers, menus, and control transitions",
+    "Filter reruns do not replay the graphic; original totals remain unchanged"
+  ],
+  "baseline": [
+    "£1,509,496.33",
+    "2,769",
+    "£545.14",
+    "754,507"
+  ],
+  "initialEvents": [
+    {
+      "kind": "header",
+      "property": "transform"
+    },
+    {
+      "kind": "brand",
+      "property": "transform",
+      "mode": "pointer"
+    },
+    {
+      "kind": "brand",
+      "property": "opacity",
+      "mode": "pointer"
+    },
+    {
+      "kind": "brand",
+      "property": "transform",
+      "mode": "pointer"
+    },
+    {
+      "kind": "brand",
+      "property": "opacity",
+      "mode": "pointer"
+    },
+    {
+      "kind": "brand",
+      "property": "transform",
+      "mode": "pointer"
+    },
+    {
+      "kind": "brand",
+      "property": "opacity",
+      "mode": "pointer"
+    }
+  ],
+  "hoverTransform": "matrix(1, 0, 0, 1, 0, -1)",
+  "pressTransform": "matrix(1, 0, 0, 1, 0, 1)",
+  "menu": {
+    "transition": "0.18s, 0.18s",
+    "origin": "0px 0px"
+  },
+  "disclosure": {
+    "opacity": "1",
+    "inert": false
+  },
+  "keyboardEvents": [],
+  "reduced": {
+    "events": [],
+    "bars": [
+      {
+        "transform": "none",
+        "transition": "0s"
+      },
+      {
+        "transform": "none",
+        "transition": "0s"
+      },
+      {
+        "transform": "none",
+        "transition": "0s"
+      }
+    ]
+  },
+  "filterBrandReplays": 0,
+  "finalMetrics": [
+    "£1,509,496.33",
+    "2,769",
+    "£545.14",
+    "754,507"
+  ],
+  "allMotion": [
+    {
+      "kind": "button",
+      "property": "border-top-color",
+      "mode": "pointer"
+    },
+    {
+      "kind": "button",
+      "property": "transform",
+      "mode": "pointer"
+    },
+    {
+      "kind": "button",
+      "property": "border-bottom-color",
+      "mode": "pointer"
+    },
+    {
+      "kind": "button",
+      "property": "border-left-color",
+      "mode": "pointer"
+    },
+    {
+      "kind": "button",
+      "property": "border-right-color",
+      "mode": "pointer"
+    },
+    {
+      "kind": "button",
+      "property": "transform",
+      "mode": "pointer"
+    },
+    {
+      "kind": "button",
+      "property": "transform",
+      "mode": "pointer"
+    }
+  ]
+}

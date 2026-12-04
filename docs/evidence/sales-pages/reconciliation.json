@@ -1,0 +1,52 @@
+{
+  "Revenue": {
+    "daily_buckets": 30,
+    "current_and_aligned_previous": "PASS"
+  },
+  "Orders": {
+    "daily_buckets": 30,
+    "current_and_aligned_previous": "PASS"
+  },
+  "AOV": {
+    "daily_buckets": 30,
+    "current_and_aligned_previous": "PASS"
+  },
+  "Units": {
+    "daily_buckets": 30,
+    "current_and_aligned_previous": "PASS"
+  },
+  "daily.csv": {
+    "rows": 30,
+    "all_four_metrics": "PASS"
+  },
+  "weekly.csv": {
+    "rows": 5,
+    "all_four_metrics": "PASS"
+  },
+  "comparison.csv": {
+    "all_values_and_changes": "PASS",
+    "selected": [
+      1509496.33,
+      2769,
+      545.1413253882268,
+      754507.0
+    ],
+    "previous": [
+      1154979.2999999998,
+      2040,
+      566.1663235294117,
+      623401.0
+    ]
+  },
+  "monthly.csv": {
+    "rows": 2,
+    "all_four_metrics": "PASS"
+  },
+  "records.csv": {
+    "complete_matching_rows": 1733,
+    "all_source_rows_reconciled": "PASS"
+  },
+  "credits.csv": {
+    "recorded_credit_value": 47740.08
+  }
+}

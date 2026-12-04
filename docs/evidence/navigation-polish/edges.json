@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "name": "Visible water ripple has two constant-width strokes, five SVG nodes, and no interactive or accessibility duplicates",
+      "visual": {
+        "opacity": "0.601876",
+        "shapes": [
+          {
+            "stroke": "non-scaling-stroke",
+            "width": 460.1142578125
+          },
+          {
+            "stroke": "non-scaling-stroke",
+            "width": 399.8953857421875
+          }
+        ],
+        "nodes": 5,
+        "hidden": "true",
+        "inert": true
+      }
+    },
+    {
+      "name": "Navigation during a fade preserves its visible opacity without a jump",
+      "opacity": "0.601876"
+    },
+    {
+      "name": "Keyboard input cancels fade and ripple"
+    },
+    {
+      "name": "Reduced-motion changes cancel fade and ripple"
+    },
+    {
+      "name": "Resize leaves no stale visual layer"
+    },
+    {
+      "name": "Sidebar collapse cancels a reveal with changing geometry"
+    },
+    {
+      "name": "Scrolling immediately restores the live page"
+    },
+    {
+      "name": "Disconnect cancels an in-progress reveal"
+    }
+  ],
+  "errors": []
+}

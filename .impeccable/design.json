@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T16:40:57.252273+00:00",
+  "title": "Design System: RetailPulse",
+  "extensions": {
+    "typography": [
+      { "name": "body", "value": "16px/24px Arial, Helvetica, sans-serif" },
+      { "name": "control", "value": "14px/22px Arial, Helvetica, sans-serif" },
+      { "name": "caption", "value": "13px/20px Arial, Helvetica, sans-serif" },
+      { "name": "metric", "value": "600 28px/40px Arial, Helvetica, sans-serif" },
+      { "name": "metric-primary", "value": "600 32px/40px Arial, Helvetica, sans-serif" },
+      { "name": "metric-compact", "value": "600 20px/32px Arial, Helvetica, sans-serif" },
+      { "name": "action-icon", "value": "18px Material Symbols Rounded; FILL 0; wght 400; GRAD 0; opsz 20" },
+      { "name": "utility-icon", "value": "20px Material Symbols Rounded" },
+      { "name": "help-icon", "value": "16px" }
+    ],
+    "shadows": [
+      {
+        "name": "raised",
+        "value": "6px 6px 14px rgba(6, 10, 35, 0.13), -5px -5px 12px rgba(255, 255, 255, 0.95), inset 0 1px 1px rgba(255, 255, 255, 0.95)",
+        "purpose": "Supporting KPI cards."
+      },
+      {
+        "name": "panel-raised",
+        "value": "3px 4px 10px rgba(6, 10, 35, 0.08), -3px -3px 8px rgba(255, 255, 255, 0.95), inset 0 1px 1px rgba(255, 255, 255, 0.95)",
+        "purpose": "Quieter filters and analytical frames keep metrics prominent."
+      },
+      {
+        "name": "button",
+        "value": "2px 3px 5px rgba(6, 10, 35, 0.13), -2px -2px 5px rgba(255, 255, 255, 0.95), inset 0 1px 1px rgba(255, 255, 255, 0.95)",
+        "purpose": "Action buttons and selected segments."
+      },
+      {
+        "name": "inset",
+        "value": "inset 2px 3px 6px rgba(6, 10, 35, 0.12), inset -2px -2px 5px rgba(255, 255, 255, 0.95)",
+        "purpose": "Fields, charts, tables, disclosures, and pressed actions."
+      },
+      {
+        "name": "navy-raised",
+        "value": "5px 6px 12px rgba(6, 10, 35, 0.22), -4px -4px 10px rgba(255, 255, 255, 0.95), inset 0 1px 1px rgba(255, 255, 255, 0.28), inset 0 -2px 3px rgba(6, 10, 35, 0.55)",
+        "purpose": "Convex primary revenue card."
+      },
+      {
+        "name": "data-inset",
+        "value": "inset 1px 2px 4px rgba(6, 10, 35, 0.06), inset -1px -1px 3px rgba(255, 255, 255, 0.95)",
+        "purpose": "Quieter Overview plot wells and data disclosures; field boundaries remain stronger."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Responsive press feedback."
+      },
+      {
+        "name": "ease-settle",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "Gentler settling for the signal graphic and menus."
+      },
+      {
+        "name": "feedback",
+        "value": "160ms",
+        "purpose": "Control color and shadow state changes."
+      },
+      {
+        "name": "press",
+        "value": "140ms",
+        "purpose": "1px button depression with 0.99 scale; 0.99 segmented-choice press."
+      },
+      {
+        "name": "reveal",
+        "value": "220ms",
+        "purpose": "Trigger-edge menu contents and disclosure opening."
+      },
+      {
+        "name": "page-fade",
+        "value": "180ms",
+        "purpose": "One outgoing viewport crossfades into the live ready destination; immediate for keyboard and reduced motion."
+      },
+      {
+        "name": "waterdrop",
+        "value": "280ms with a 24ms overlapping second ring",
+        "purpose": "Visible water ripples over the ready destination, with a content-area origin and non-scaling SVG strokes."
+      },
+      {
+        "name": "skeleton-wave",
+        "value": "900ms linear, at most 3 passes",
+        "purpose": "One compositor shimmer across the loading surface; ends immediately when content is ready."
+      },
+      {
+        "name": "signal",
+        "value": "220ms",
+        "purpose": "Finite brand-bar scale, baseline sweep and endpoint reveal on the first document load."
+      },
+      {
+        "name": "stagger",
+        "value": "30ms",
+        "purpose": "Five graphic elements settle within 280ms total."
+      },
+      {
+        "name": "tooltip",
+        "value": "0s",
+        "purpose": "Analytical tooltips appear immediately."
+      },
+      {
+        "name": "keyboard",
+        "value": "0s",
+        "purpose": "Keyboard input suppresses motion; pointer input restores it."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0s",
+        "purpose": "Immediate states and cancellation of active signal animations."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "content-wrap",
+        "value": "900px"
+      },
+      {
+        "name": "content-compact",
+        "value": "560px"
+      },
+      {
+        "name": "content-single-kpi",
+        "value": "320px"
+      },
+      {
+        "name": "viewport-phone",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Raised neutral action; reverses to inset on press.",
+      "html": "<button class=\"ds-button\">Reset filters</button>",
+      "css": ".ds-button{font:14px/22px Arial,Helvetica,sans-serif;min-height:44px;border:1px solid #80899f;border-radius:10px;padding:8px 16px;color:#070c27;background:linear-gradient(160deg,rgba(255,255,255,.9),rgba(255,255,255,.15)) #f5f7fd;box-shadow:2px 3px 5px rgba(6,10,35,.13),-2px -2px 5px rgba(255,255,255,.95),inset 0 1px 1px rgba(255,255,255,.95);transition:background-color 160ms ease,border-color 160ms ease,box-shadow 160ms ease,transform 140ms cubic-bezier(.23,1,.32,1)}@media(hover:hover) and (pointer:fine){.ds-button:hover:not(:disabled){border-color:#2759fb;background-color:#e9efff}}.ds-button:focus-visible{outline:3px solid #2759fb;outline-offset:2px}.ds-button:active:not(:disabled){box-shadow:inset 2px 3px 6px rgba(6,10,35,.12),inset -2px -2px 5px rgba(255,255,255,.95);transform:translateY(1px) scale(.99)}.ds-button:disabled{box-shadow:none;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button{transition:none;transform:none}}"
+    },
+    {
+      "name": "Inset text field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Recessed editable field with a visible control boundary.",
+      "html": "<label class=\"ds-field-label\">Transaction search <input class=\"ds-field\" type=\"search\" placeholder=\"Invoice or product\"></label>",
+      "css": ".ds-field-label{font:14px/22px Arial,Helvetica,sans-serif;color:#070c27}.ds-field{display:block;min-height:44px;border:1px solid #80899f;border-radius:10px;background:#f5f7fd;color:#070c27;box-shadow:inset 2px 3px 6px rgba(6, 10, 35, 0.12), inset -2px -2px 5px rgba(255, 255, 255, 0.95);font:14px/22px Arial,Helvetica,sans-serif}.ds-field:focus-visible{outline:3px solid #2759fb;outline-offset:2px;}@media(max-width:760px){.ds-field{font-size:16px}}"
+    },
+    {
+      "name": "Selected navigation",
+      "kind": "nav",
+      "refersTo": "navigation-selected",
+      "description": "Beveled active row; the application uses a native radio for page selection.",
+      "html": "<nav aria-label=\"Workspace\"><a class=\"ds-nav\" href=\"#overview\" aria-current=\"page\">Overview</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;min-height:44px;padding:10px 12px;border-radius:10px;color:#fff;text-decoration:none;font:600 14px Arial,Helvetica,sans-serif;background:linear-gradient(170deg,color-mix(in srgb,#2759fb,white 6%),#2759fb 55%,color-mix(in srgb,#2759fb,#060a23 20%));box-shadow:2px 3px 6px rgba(6,10,35,0.22),inset 0 1px 1px rgba(255,255,255,0.55),inset 0 -1px 2px rgba(6,10,35,0.3)}.ds-nav:hover{background:linear-gradient(170deg,#2759fb,#244ce0)}.ds-nav:focus-visible{outline:3px solid #2759fb;outline-offset:2px;}"
+    },
+    {
+      "name": "Analytical panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Raised analytical frame with an inset data well; static surfaces do not imply an action.",
+      "html": "<section class=\"ds-panel\"><h2>Revenue trend</h2><div class=\"ds-well\">Current period / comparison period</div></section>",
+      "css": ".ds-panel{font-family:Arial,Helvetica,sans-serif;color:#070c27;border-radius:16px;padding:16px;background:linear-gradient(145deg,#fff,#f5f7fd);box-shadow:3px 4px 10px rgba(6, 10, 35, 0.08), -3px -3px 8px rgba(255, 255, 255, 0.95), inset 0 1px 1px rgba(255, 255, 255, 0.95)}.ds-panel h2{font-size:16px;font-weight:600;line-height:24px}.ds-well{padding:16px;border-radius:12px;background:#f5f7fd;box-shadow:inset 2px 3px 6px rgba(6, 10, 35, 0.12), inset -2px -2px 5px rgba(255, 255, 255, 0.95)}"
+    },
+    {
+      "name": "Revenue card",
+      "kind": "card",
+      "refersTo": "revenue-card",
+      "description": "Convex navy primary KPI with white label and tabular figures; the preview uses an observed default value.",
+      "html": "<section class=\"ds-revenue\"><div>Revenue</div><strong>?1,509,496.33</strong></section>",
+      "css": ".ds-revenue{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums;min-height:144px;padding:20px;border-radius:16px;color:#fff;background:linear-gradient(145deg,color-mix(in srgb,#060a23,#2759fb 28%),#060a23 75%);box-shadow:5px 6px 12px rgba(6, 10, 35, 0.22), -4px -4px 10px rgba(255, 255, 255, 0.95), inset 0 1px 1px rgba(255, 255, 255, 0.28), inset 0 -2px 3px rgba(6, 10, 35, 0.55)}.ds-revenue strong{display:block;font-size:32px;font-weight:600;line-height:40px}"
+    },
+    {
+      "name": "Selected segment",
+      "kind": "chip",
+      "refersTo": "segment-selected",
+      "description": "Raised selected choice inside a recessed aggregation tray.",
+      "html": "<div class=\"ds-tray\" role=\"radiogroup\" aria-label=\"Revenue aggregation\"><button class=\"ds-segment\" role=\"radio\" aria-checked=\"true\">Weekly</button></div>",
+      "css": ".ds-tray{padding:6px;border-radius:12px;background:#eef1f9;box-shadow:inset 2px 3px 6px rgba(6, 10, 35, 0.12), inset -2px -2px 5px rgba(255, 255, 255, 0.95)}.ds-segment{min-height:44px;border:1px solid #404efd;border-radius:6px;color:#404efd;font:14px Arial,Helvetica,sans-serif;background:linear-gradient(160deg,#fff,#f5f7fd);box-shadow:2px 3px 5px rgba(6, 10, 35, 0.13), -2px -2px 5px rgba(255, 255, 255, 0.95), inset 0 1px 1px rgba(255, 255, 255, 0.95)}.ds-segment:focus-visible{outline:3px solid #2759fb;outline-offset:2px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Molded instrument panel",
+    "overview": "Soft skeuomorphism gives the established retail analytics workspace tactile grouping and clear state feedback. Cool white panels rise from the canvas; fields and plots sit inside it. The navy revenue card carries the strongest depth; quieter panel shadows preserve the hierarchy. The owner's 27 November 2026 dashboard reference sets the material treatment. The Emil Kowalski refinement adds a finite signal tile and consistent press feedback. Native selected rows supply navigation feedback; the 4 December recording led to visible water ripples and a short crossfade without moving loading lines. ENERGY 2 / RHYTHM 2 / MOTION 2 keeps analytical data steady.",
+    "keyCharacteristics": [
+      "Established navy, blue, cyan, violet, and cool white palette.",
+      "Upper-left highlights, paired shadows, and recessed data wells.",
+      "Revenue-first hierarchy, native controls, and restrained state motion."
+    ],
+    "rules": [
+      {
+        "name": "The Palette Rule",
+        "body": "Keep the brand primitives intact; derive highlights and shadows from the existing palette. Preserve native signed delta semantics.",
+        "section": "colors"
+      },
+      {
+        "name": "The Material Rule",
+        "body": "Depth groups a task or communicates a state; charts and KPI values remain stable. The quiet findings section retains a simple top rule.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve logo primitives, analytical hierarchy, and native control semantics.",
+      "Do use raised grouping and inset wells consistently with upper-left lighting.",
+      "Do preserve wrapping filter labels, explicit focus, and reduced-motion behavior."
+    ],
+    "donts": [
+      "Don't turn static KPI cards into apparent actions with hover motion.",
+      "Don't replace real data, metric definitions, navigation, or existing assets for a visual change.",
+      "Don't add decorative animation or introduce an unrelated accent."
+    ]
+  }
+}

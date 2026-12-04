@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "name": "Desktop overview geometry and original KPIs",
+      "detail": {
+        "viewport": 1440,
+        "width": 1440,
+        "main": 1140,
+        "metrics": [
+          {
+            "width": 290,
+            "scroll": 290
+          },
+          {
+            "width": 193,
+            "scroll": 193
+          },
+          {
+            "width": 193,
+            "scroll": 193
+          },
+          {
+            "width": 193,
+            "scroll": 193
+          }
+        ],
+        "controls": []
+      }
+    },
+    {
+      "name": "Overview has summary and two top-five rankings",
+      "detail": [
+        5,
+        5
+      ]
+    },
+    {
+      "name": "All four metrics use correct units and 30 daily buckets"
+    },
+    {
+      "name": "Comparison, breakdown and raw-record downloads; drilldown Back"
+    },
+    {
+      "name": "Monthly grouping across October-November; reset restores daily"
+    },
+    {
+      "name": "Desktop analysis geometry",
+      "detail": {
+        "viewport": 1440,
+        "width": 1440,
+        "main": 1140,
+        "metrics": [
+          {
+            "width": 314,
+            "scroll": 314
+          },
+          {
+            "width": 314,
+            "scroll": 314
+          },
+          {
+            "width": 314,
+            "scroll": 314
+          }
+        ],
+        "controls": [
+          {
+            "left": 347,
+            "top": 409,
+            "width": 515
+          },
+          {
+            "left": 878,
+            "top": 409,
+            "width": 515
+          }
+        ]
+      }
+    },
+    {
+      "name": "Phone analysis reflow",
+      "detail": {
+        "viewport": 390,
+        "width": 390,
+        "main": 390,
+        "metrics": [
+          {
+            "width": 304,
+            "scroll": 304
+          },
+          {
+            "width": 304,
+            "scroll": 304
+          },
+          {
+            "width": 304,
+            "scroll": 304
+          }
+        ],
+        "controls": [
+          {
+            "left": 31,
+            "top": 609,
+            "width": 328
+          },
+          {
+            "left": 31,
+            "top": 697,
+            "width": 328
+          }
+        ]
+      }
+    },
+    {
+      "name": "Keyboard focus available",
+      "detail": {
+        "tag": "A",
+        "outline": "solid"
+      }
+    },
+    {
+      "name": "Phone overview reflow",
+      "detail": {
+        "viewport": 390,
+        "width": 390,
+        "main": 390,
+        "metrics": [
+          {
+            "width": 147,
+            "scroll": 147
+          },
+          {
+            "width": 147,
+            "scroll": 147
+          },
+          {
+            "width": 147,
+            "scroll": 147
+          },
+          {
+            "width": 147,
+            "scroll": 147
+          }
+        ],
+        "controls": []
+      }
+    }
+  ],
+  "errors": []
+}

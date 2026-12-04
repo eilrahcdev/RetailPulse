@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "name": "Interrupted waterdrop preserves the exact visible clip and positioned composition",
+      "frozen": {
+        "clip": "circle(79.7282px at 16px 230px)",
+        "inert": true,
+        "hidden": "true",
+        "descendants": 883
+      },
+      "continuation": {
+        "clip": "circle(79.7282px at 16px 230px)",
+        "position": "absolute",
+        "previous": "absolute",
+        "topLevelReveals": 0,
+        "covers": 1
+      }
+    },
+    {
+      "name": "Keyboard input cancels an active waterdrop immediately and restores controls"
+    },
+    {
+      "name": "Changing reduced motion during reveal removes both visual layers"
+    },
+    {
+      "name": "Resize cancels a reveal without leaving a stale clip or cover"
+    },
+    {
+      "name": "Sidebar layout changes cancel the reveal without stale geometry"
+    },
+    {
+      "name": "Scrolling during the reveal restores the live page immediately"
+    },
+    {
+      "name": "Browsers without circle clipping use the existing short fade fallback"
+    }
+  ],
+  "errors": []
+}

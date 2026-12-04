@@ -1,0 +1,80 @@
+{
+  "checks": [
+    "Startup wave moves in light/dark browser preferences and on phones; reduced motion disables it and the branded handoff completes",
+    "Warm skeleton uses one compositor wave, retains inert/hidden masks, and masks only visible content after scrolling",
+    "Reduced motion and keyboard input remove the wave while preserving loading feedback and native focus",
+    "Mask geometry reflows on phone resize, has no clipped bars, and restores on disconnect",
+    "Three independent section beats form a short page wave; a live reduced-motion change cancels the entire timeline"
+  ],
+  "startup": [
+    {
+      "width": 1440,
+      "colorScheme": "light",
+      "wave": "rp-startup-wave",
+      "duration": "0.9s",
+      "iterations": "3",
+      "transform": "matrix(1, 0, 0, 1, 1320.01, 0)",
+      "background": "rgb(245, 247, 253)",
+      "overflow": false,
+      "handoff": true,
+      "brandedFavicon": true
+    },
+    {
+      "width": 390,
+      "colorScheme": "light",
+      "wave": "rp-startup-wave",
+      "duration": "0.9s",
+      "iterations": "3",
+      "transform": "matrix(1, 0, 0, 1, 167.12, 0)",
+      "background": "rgb(245, 247, 253)",
+      "overflow": false,
+      "handoff": true,
+      "brandedFavicon": true
+    },
+    {
+      "width": 1440,
+      "colorScheme": "dark",
+      "wave": "rp-startup-wave",
+      "duration": "0.9s",
+      "iterations": "3",
+      "transform": "matrix(1, 0, 0, 1, 753.228, 0)",
+      "background": "rgb(245, 247, 253)",
+      "overflow": false,
+      "handoff": true,
+      "brandedFavicon": true
+    }
+  ],
+  "errors": [],
+  "warm": {
+    "layers": 1,
+    "masks": 16,
+    "duration": 900,
+    "iterations": 3,
+    "frames": [
+      {
+        "transform": "translateX(-180px)"
+      },
+      {
+        "transform": "translateX(1256px)"
+      }
+    ],
+    "accessible": true
+  },
+  "pageWave": [
+    {
+      "target": "stVerticalBlock st-key-page_header_Sales_Analysis st-emotion-cache-1ndq807 e399r293",
+      "duration": 800,
+      "delay": 0
+    },
+    {
+      "target": "stVerticalBlock st-key-filters st-emotion-cache-1ndq807 e399r293",
+      "duration": 790,
+      "delay": 22
+    },
+    {
+      "target": "stVerticalBlock st-key-results st-emotion-cache-1ndq807 e399r293",
+      "duration": 780,
+      "delay": 36
+    }
+  ]
+}

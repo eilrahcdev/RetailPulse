@@ -25,6 +25,10 @@ Download the [UCI Online Retail workbook](#dataset) into
 `data/raw/Online Retail.xlsx`, or upload it through **Dataset & methodology**
 in the sidebar. The workbook is excluded from Git.
 
+Keep launching `app.py`. It starts the server and shows the light RetailPulse
+skeleton immediately; `dashboard.py` contains the dashboard it loads. This
+prevents the generic dark startup placeholder from flashing before the app opens.
+
 Use the sidebar to change pages. The default period is the latest fully covered
 calendar month, November 2011 for this workbook. The dataset is historical.
 
@@ -380,7 +384,8 @@ retailpulse/
 |   |-- test_data_processing.py    # Classification, quality, filters, CSV
 |   |-- test_metrics.py            # Business calculations and reconciliation
 |   `-- test_app.py                # Navigation, filters, and explorer behavior
-|-- app.py                         # Cached data, navigation, shared filters
+|-- app.py                         # Server entry point and early startup styling
+|-- dashboard.py                   # Cached data, navigation, shared filters
 |-- pyproject.toml                 # Editable package and pytest configuration
 |-- requirements.txt               # Pinned environment and local editable package
 |-- README.md

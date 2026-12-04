@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "colorScheme": "dark",
+      "width": 1440,
+      "action": "startup",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "not-mounted",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ]
+    },
+    {
+      "colorScheme": "dark",
+      "width": 1440,
+      "action": "refresh",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "not-mounted",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ],
+      "navigation": "Sales Analysis opened"
+    },
+    {
+      "colorScheme": "light",
+      "width": 1440,
+      "action": "startup",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "none",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ]
+    },
+    {
+      "colorScheme": "light",
+      "width": 1440,
+      "action": "refresh",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "not-mounted",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ],
+      "navigation": "Sales Analysis opened"
+    },
+    {
+      "colorScheme": "dark",
+      "width": 375,
+      "action": "startup",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "not-mounted",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ]
+    },
+    {
+      "colorScheme": "dark",
+      "width": 375,
+      "action": "refresh",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "not-mounted",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ],
+      "navigation": "Sales Analysis opened"
+    },
+    {
+      "colorScheme": "light",
+      "width": 375,
+      "action": "startup",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "none",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ]
+    },
+    {
+      "colorScheme": "light",
+      "width": 375,
+      "action": "refresh",
+      "immediateSkeleton": true,
+      "genericSkeletonDisplay": "none",
+      "canvas": "rgb(245, 247, 253)",
+      "body": "rgb(245, 247, 253)",
+      "cssBeforeScript": true,
+      "pythonStarted": false,
+      "metrics": [
+        "£1,509,496.33",
+        "2,769",
+        "£545.14",
+        "754,507"
+      ],
+      "navigation": "Sales Analysis opened"
+    }
+  ],
+  "errors": [],
+  "handoff": [
+    "loading",
+    "content",
+    "error"
+  ]
+}

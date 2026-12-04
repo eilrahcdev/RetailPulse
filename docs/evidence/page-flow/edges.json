@@ -1,0 +1,52 @@
+{
+  "checks": [
+    "Frozen copy retains viewport bounds with no duplicate IDs or native form groups",
+    "Live reduced-motion preference releases an in-flight fade",
+    "Viewport resize during a switch restores the native page and controls",
+    "Refresh completes the branded startup handoff and retains the RetailPulse favicon",
+    "A stopped run completed between browser frames releases without the unconfirmed-activation timeout"
+  ],
+  "waiting": {
+    "notice": "\"Loading Sales Analysis…\"",
+    "noticeOpacity": "1",
+    "zIndex": "1",
+    "formNames": 0,
+    "duplicateIds": [],
+    "main": {
+      "x": 300,
+      "y": 0,
+      "width": 1140,
+      "height": 1000,
+      "top": 0,
+      "right": 1440,
+      "bottom": 1000,
+      "left": 300
+    },
+    "cover": {
+      "x": 300,
+      "y": 0,
+      "width": 1140,
+      "height": 1000,
+      "top": 0,
+      "right": 1440,
+      "bottom": 1000,
+      "left": 300
+    }
+  },
+  "paused": {
+    "duration": 800,
+    "properties": [
+      "1",
+      "0"
+    ]
+  },
+  "refresh": {
+    "startup": false,
+    "covers": 0,
+    "title": "RetailPulse | Retail Sales Intelligence",
+    "icons": [
+      "http://127.0.0.1:8512/media/361c84a9b33f0e0375e374f1dff1a1e4.png"
+    ]
+  },
+  "fastStoppedRunMs": 577
+}

@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-27",
+  "source": "Local original UCI Online Retail workbook",
+  "errors": [],
+  "actions": [
+    {
+      "action": "Weekly revenue aggregation",
+      "result": "Selected state changes and chart rerenders"
+    },
+    {
+      "action": "Date picker",
+      "result": "Calendar opens and Escape closes it"
+    },
+    {
+      "action": "Country filter",
+      "result": "France changes the revenue KPI"
+    },
+    {
+      "action": "Reset filters",
+      "result": "Restores original real-workbook totals"
+    },
+    {
+      "action": "Product filter",
+      "result": "Selecting WHITE HANGING HEART changes the sales results"
+    },
+    {
+      "action": "Revenue disclosure",
+      "result": "Accessible data table expands"
+    },
+    {
+      "action": "Duplicate policy",
+      "result": "Toggle changes totals, then original policy is restored"
+    },
+    {
+      "action": "Navigation: Sales Analysis",
+      "result": "Correct heading renders without a Streamlit exception"
+    },
+    {
+      "action": "Sales tabs",
+      "result": "Activated Credit composition, Countries, Items, Monthly credits"
+    },
+    {
+      "action": "Navigation: Product Performance",
+      "result": "Correct heading renders without a Streamlit exception"
+    },
+    {
+      "action": "Navigation: Geographic Analysis",
+      "result": "Correct heading renders without a Streamlit exception"
+    },
+    {
+      "action": "Navigation: Data Explorer",
+      "result": "Correct heading renders without a Streamlit exception"
+    },
+    {
+      "action": "Transaction search",
+      "result": "Query is accepted and matching records render"
+    },
+    {
+      "action": "Navigation: Data Quality Center",
+      "result": "Correct heading renders without a Streamlit exception"
+    },
+    {
+      "action": "Entire-workbook audit",
+      "result": "Reset is disabled while auditing the entire workbook"
+    },
+    {
+      "action": "Current-filter audit",
+      "result": "Reset becomes enabled for the filtered audit"
+    },
+    {
+      "action": "Phone sidebar",
+      "result": "Drawer opens, navigates to quality center, and closes"
+    },
+    {
+      "action": "Keyboard focus",
+      "result": "Reset control has a visible 3px focus outline"
+    },
+    {
+      "action": "Reduced motion",
+      "result": "Control transitions are disabled"
+    }
+  ],
+  "widths": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "clippedMetrics": []
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "clippedMetrics": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "clippedMetrics": []
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "clippedMetrics": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "clippedMetrics": []
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "clippedMetrics": []
+    }
+  ],
+  "baseline": [
+    "£1,509,496.33",
+    "2,769",
+    "£545.14",
+    "754,507"
+  ],
+  "focus": {
+    "visible": true,
+    "outline": "solid",
+    "width": "3px"
+  },
+  "reducedMotion": "0s",
+  "finalMetrics": [
+    "£1,509,496.33",
+    "2,769",
+    "£545.14",
+    "754,507"
+  ]
+}

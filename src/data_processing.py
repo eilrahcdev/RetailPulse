@@ -16,8 +16,12 @@ RETURN = "Return / cancellation"
 EXCLUDED = "Excluded / review"
 
 
-def read_workbook(source: Path | bytes) -> pd.DataFrame:
+def read_workbook(source: Path | bytes, cache_dir: Path | None = None) -> pd.DataFrame:
     """Read identifiers as strings so their leading zeros are preserved."""
+    if cache_dir is not None and isinstance(source, Path):
+        from src.workbook_cache import read_cached_workbook
+
+        return read_cached_workbook(source, cache_dir, lambda: read_workbook(source), REQUIRED_COLUMNS)
     workbook = BytesIO(source) if isinstance(source, bytes) else source
     frame = pd.read_excel(
         workbook,

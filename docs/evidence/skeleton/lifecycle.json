@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "name": "Quick lifecycle changes do not flash skeletons",
+      "detail": true
+    },
+    {
+      "name": "Masks reflow during viewport changes and clear on disconnect",
+      "detail": true
+    },
+    {
+      "name": "Invalid upload replaces the skeleton with recovery guidance",
+      "detail": true
+    },
+    {
+      "name": "Valid upload recovers and displays real fixture metrics",
+      "detail": true
+    },
+    {
+      "name": "Country filters and Reset still update the correct metrics",
+      "detail": true
+    },
+    {
+      "name": "Transaction export retains all seven fixture records",
+      "detail": true
+    },
+    {
+      "name": "Empty workbook clears skeletons and displays its actionable state",
+      "detail": true
+    }
+  ],
+  "errors": []
+}

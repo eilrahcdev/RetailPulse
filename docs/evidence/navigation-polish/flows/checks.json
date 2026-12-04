@@ -1,0 +1,7717 @@
+{
+  "checks": [
+    {
+      "name": "One stable outgoing frame crossfades into the ready destination with a visible two-ring ripple and neither loading line",
+      "details": [
+        {
+          "name": "outgoing",
+          "captured": true,
+          "phase": "waiting",
+          "opacity": 1
+        },
+        {
+          "name": "waterdrop",
+          "captured": true,
+          "phase": "revealing",
+          "opacity": 1
+        },
+        {
+          "name": "destination",
+          "captured": true,
+          "opacity": null
+        }
+      ]
+    },
+    {
+      "name": "All six destinations switch without stacked overlays or horizontal overflow at desktop and two phone widths",
+      "details": 18
+    },
+    {
+      "name": "Three rapid navigation clicks settle on the latest destination with one outgoing frame"
+    },
+    {
+      "name": "A second navigation during the waterdrop completes without leaving a cover or inert page"
+    },
+    {
+      "name": "Keyboard navigation changes pages without a decorative fade"
+    },
+    {
+      "name": "Reduced-motion navigation changes pages without a decorative fade"
+    },
+    {
+      "name": "A CPU-throttled page switch keeps the outgoing frame stable and releases it after rendering"
+    },
+    {
+      "name": "Product record selection, CSV download, and Back navigation retain their original behavior"
+    },
+    {
+      "name": "Credit action still focuses and displays the correct section after the transition",
+      "details": {
+        "top": 384.625,
+        "bottom": 855.625,
+        "focused": "Returns & cancellations"
+      }
+    },
+    {
+      "name": "Excluded-line action retains its review filter"
+    },
+    {
+      "name": "Country filtering persists across navigation and Reset restores the original sales totals"
+    },
+    {
+      "name": "An activation cancelled before a rerun releases its frame and controls"
+    },
+    {
+      "name": "A disconnected lifecycle clears the outgoing frame and restores controls"
+    },
+    {
+      "name": "Shared stylesheet and controllers are fetched once and are not reinserted on navigation",
+      "details": [
+        "http://127.0.0.1:8512/retailpulse-assets/styles.css?v=8270c6ebbd22",
+        "http://127.0.0.1:8512/retailpulse-assets/page-flow.js?v=c3bb21f1fac0",
+        "http://127.0.0.1:8512/retailpulse-assets/motion.js?v=14d48f952ef3",
+        "http://127.0.0.1:8512/retailpulse-assets/loading.js?v=8515d089ee2a"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "width": 1440,
+      "page": "Product Performance",
+      "frames": 47,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 1440,
+      "page": "Geographic Analysis",
+      "frames": 47,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 1440,
+      "page": "Data Explorer",
+      "frames": 49,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 1440,
+      "page": "Data Quality Center",
+      "frames": 46,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 1440,
+      "page": "Sales Analysis",
+      "frames": 40,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 1440,
+      "page": "Sales Overview",
+      "frames": 43,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 390,
+      "page": "Product Performance",
+      "frames": 73,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 390,
+      "page": "Geographic Analysis",
+      "frames": 43,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 390,
+      "page": "Data Explorer",
+      "frames": 47,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 390,
+      "page": "Data Quality Center",
+      "frames": 44,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 390,
+      "page": "Sales Analysis",
+      "frames": 43,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 390,
+      "page": "Sales Overview",
+      "frames": 41,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 320,
+      "page": "Product Performance",
+      "frames": 76,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 320,
+      "page": "Geographic Analysis",
+      "frames": 46,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 320,
+      "page": "Data Explorer",
+      "frames": 39,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 320,
+      "page": "Data Quality Center",
+      "frames": 55,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 320,
+      "page": "Sales Analysis",
+      "frames": 40,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    },
+    {
+      "width": 320,
+      "page": "Sales Overview",
+      "frames": 39,
+      "pendingMaskOverlap": false,
+      "maxCovers": 1
+    }
+  ],
+  "errors": [],
+  "assets": [
+    "http://127.0.0.1:8512/retailpulse-assets/styles.css?v=8270c6ebbd22",
+    "http://127.0.0.1:8512/retailpulse-assets/page-flow.js?v=c3bb21f1fac0",
+    "http://127.0.0.1:8512/retailpulse-assets/motion.js?v=14d48f952ef3",
+    "http://127.0.0.1:8512/retailpulse-assets/loading.js?v=8515d089ee2a"
+  ],
+  "timeline": [
+    {
+      "time": 15437,
+      "wall": 1796395823013,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 15454,
+      "wall": 1796395823030,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 15522,
+      "wall": 1796395823098,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 15525,
+      "wall": 1796395823101,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 15568,
+      "wall": 1796395823145,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 15979,
+      "wall": 1796395823555,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 15993,
+      "wall": 1796395823569,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16126,
+      "wall": 1796395823702,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16131,
+      "wall": 1796395823708,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16140,
+      "wall": 1796395823716,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16155,
+      "wall": 1796395823731,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16204,
+      "wall": 1796395823781,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16212,
+      "wall": 1796395823788,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16263,
+      "wall": 1796395823839,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16299,
+      "wall": 1796395823875,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16554,
+      "wall": 1796395824130,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16564,
+      "wall": 1796395824140,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16697,
+      "wall": 1796395824273,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16720,
+      "wall": 1796395824297,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16729,
+      "wall": 1796395824305,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16761,
+      "wall": 1796395824338,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16772,
+      "wall": 1796395824349,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16787,
+      "wall": 1796395824364,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16839,
+      "wall": 1796395824416,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 16845,
+      "wall": 1796395824422,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17330,
+      "wall": 1796395824906,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17398,
+      "wall": 1796395824974,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17613,
+      "wall": 1796395825189,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17695,
+      "wall": 1796395825271,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17768,
+      "wall": 1796395825344,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17774,
+      "wall": 1796395825350,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17787,
+      "wall": 1796395825364,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17812,
+      "wall": 1796395825388,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17820,
+      "wall": 1796395825396,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17856,
+      "wall": 1796395825432,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17870,
+      "wall": 1796395825447,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17887,
+      "wall": 1796395825464,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17904,
+      "wall": 1796395825480,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17920,
+      "wall": 1796395825496,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17937,
+      "wall": 1796395825513,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17953,
+      "wall": 1796395825530,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17970,
+      "wall": 1796395825547,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 17987,
+      "wall": 1796395825563,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18003,
+      "wall": 1796395825580,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18020,
+      "wall": 1796395825597,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18050,
+      "wall": 1796395825626,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18081,
+      "wall": 1796395825657,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18083,
+      "wall": 1796395825659,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18086,
+      "wall": 1796395825663,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18103,
+      "wall": 1796395825680,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18120,
+      "wall": 1796395825696,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18136,
+      "wall": 1796395825713,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18153,
+      "wall": 1796395825729,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18170,
+      "wall": 1796395825746,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18186,
+      "wall": 1796395825763,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18203,
+      "wall": 1796395825779,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18220,
+      "wall": 1796395825796,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18241,
+      "wall": 1796395825817,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18253,
+      "wall": 1796395825830,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18270,
+      "wall": 1796395825846,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18287,
+      "wall": 1796395825863,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18303,
+      "wall": 1796395825879,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18320,
+      "wall": 1796395825896,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18336,
+      "wall": 1796395825913,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18353,
+      "wall": 1796395825929,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18370,
+      "wall": 1796395825946,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18387,
+      "wall": 1796395825963,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18403,
+      "wall": 1796395825980,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18419,
+      "wall": 1796395825996,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18438,
+      "wall": 1796395826014,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18453,
+      "wall": 1796395826029,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18470,
+      "wall": 1796395826046,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18486,
+      "wall": 1796395826063,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18503,
+      "wall": 1796395826079,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18520,
+      "wall": 1796395826096,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18537,
+      "wall": 1796395826113,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18553,
+      "wall": 1796395826129,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18570,
+      "wall": 1796395826147,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18586,
+      "wall": 1796395826162,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18603,
+      "wall": 1796395826179,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18620,
+      "wall": 1796395826197,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18636,
+      "wall": 1796395826213,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18653,
+      "wall": 1796395826229,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18669,
+      "wall": 1796395826246,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18686,
+      "wall": 1796395826263,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18732,
+      "wall": 1796395826308,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18757,
+      "wall": 1796395826333,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 18796,
+      "wall": 1796395826372,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18854,
+      "wall": 1796395826430,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.628883,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18866,
+      "wall": 1796395826442,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0925631,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18884,
+      "wall": 1796395826460,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0457217,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18890,
+      "wall": 1796395826466,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0211631,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18907,
+      "wall": 1796395826483,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.00874294,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18924,
+      "wall": 1796395826500,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.00296658,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18943,
+      "wall": 1796395826519,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.000669575,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18955,
+      "wall": 1796395826532,
+      "phase": "revealing",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0000496705,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 18979,
+      "wall": 1796395826555,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 19010,
+      "wall": 1796395826586,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 19022,
+      "wall": 1796395826598,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 19038,
+      "wall": 1796395826615,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 19054,
+      "wall": 1796395826630,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 230px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 230px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    }
+  ],
+  "recording": [
+    {
+      "name": "outgoing",
+      "captured": true,
+      "phase": "waiting",
+      "opacity": 1
+    },
+    {
+      "name": "waterdrop",
+      "captured": true,
+      "phase": "revealing",
+      "opacity": 1
+    },
+    {
+      "name": "destination",
+      "captured": true,
+      "opacity": null
+    }
+  ],
+  "rapid": [
+    {
+      "time": 46016,
+      "wall": 1796395853593,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46033,
+      "wall": 1796395853610,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46050,
+      "wall": 1796395853626,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46066,
+      "wall": 1796395853643,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46083,
+      "wall": 1796395853659,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46100,
+      "wall": 1796395853676,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46116,
+      "wall": 1796395853693,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46133,
+      "wall": 1796395853709,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46174,
+      "wall": 1796395853751,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46176,
+      "wall": 1796395853753,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46201,
+      "wall": 1796395853777,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 46242,
+      "wall": 1796395853818,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46273,
+      "wall": 1796395853850,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46292,
+      "wall": 1796395853869,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46328,
+      "wall": 1796395853904,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46347,
+      "wall": 1796395853924,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46358,
+      "wall": 1796395853935,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46368,
+      "wall": 1796395853944,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46451,
+      "wall": 1796395854027,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46455,
+      "wall": 1796395854032,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46558,
+      "wall": 1796395854134,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46572,
+      "wall": 1796395854149,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46673,
+      "wall": 1796395854249,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46715,
+      "wall": 1796395854292,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46748,
+      "wall": 1796395854325,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46817,
+      "wall": 1796395854393,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46831,
+      "wall": 1796395854407,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46944,
+      "wall": 1796395854520,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 46958,
+      "wall": 1796395854534,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47018,
+      "wall": 1796395854594,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47102,
+      "wall": 1796395854679,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47107,
+      "wall": 1796395854683,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47158,
+      "wall": 1796395854734,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47225,
+      "wall": 1796395854802,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47289,
+      "wall": 1796395854865,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47341,
+      "wall": 1796395854917,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47369,
+      "wall": 1796395854946,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47437,
+      "wall": 1796395855013,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47453,
+      "wall": 1796395855029,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47470,
+      "wall": 1796395855046,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47609,
+      "wall": 1796395855186,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47621,
+      "wall": 1796395855197,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47637,
+      "wall": 1796395855213,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47683,
+      "wall": 1796395855260,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47685,
+      "wall": 1796395855261,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47700,
+      "wall": 1796395855276,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47717,
+      "wall": 1796395855293,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47751,
+      "wall": 1796395855328,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47766,
+      "wall": 1796395855343,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47785,
+      "wall": 1796395855361,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47800,
+      "wall": 1796395855377,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47820,
+      "wall": 1796395855397,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47874,
+      "wall": 1796395855450,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47891,
+      "wall": 1796395855468,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47931,
+      "wall": 1796395855507,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 47940,
+      "wall": 1796395855516,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 48092,
+      "wall": 1796395855668,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 48156,
+      "wall": 1796395855733,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 48253,
+      "wall": 1796395855829,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 48300,
+      "wall": 1796395855876,
+      "phase": "waiting",
+      "running": true,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 48382,
+      "wall": 1796395855958,
+      "phase": "waiting",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 48420,
+      "wall": 1796395855996,
+      "phase": "waiting",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 48446,
+      "wall": 1796395856022,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48454,
+      "wall": 1796395856031,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.628545,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48466,
+      "wall": 1796395856043,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.35422,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48484,
+      "wall": 1796395856060,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.18469,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48500,
+      "wall": 1796395856077,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0936574,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48517,
+      "wall": 1796395856093,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0460929,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48533,
+      "wall": 1796395856110,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0213538,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48550,
+      "wall": 1796395856126,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.00878485,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48567,
+      "wall": 1796395856143,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.00300673,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48583,
+      "wall": 1796395856160,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.000697962,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48600,
+      "wall": 1796395856176,
+      "phase": "revealing",
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Sales Overview",
+      "opacity": 0.0000555844,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48619,
+      "wall": 1796395856195,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48633,
+      "wall": 1796395856210,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48650,
+      "wall": 1796395856226,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48666,
+      "wall": 1796395856243,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48691,
+      "wall": 1796395856267,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48700,
+      "wall": 1796395856276,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48716,
+      "wall": 1796395856293,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 410px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 410px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48733,
+      "wall": 1796395856310,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 48750,
+      "wall": 1796395856326,
+      "running": false,
+      "title": "Data Explorer",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    }
+  ],
+  "keyboard": [
+    {
+      "time": 52599,
+      "wall": 1796395860175,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52684,
+      "wall": 1796395860260,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52686,
+      "wall": 1796395860263,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52711,
+      "wall": 1796395860288,
+      "running": false,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52727,
+      "wall": 1796395860304,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52755,
+      "wall": 1796395860332,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52756,
+      "wall": 1796395860332,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52769,
+      "wall": 1796395860345,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52785,
+      "wall": 1796395860361,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52800,
+      "wall": 1796395860376,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52816,
+      "wall": 1796395860392,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52832,
+      "wall": 1796395860409,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52880,
+      "wall": 1796395860456,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52887,
+      "wall": 1796395860463,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52905,
+      "wall": 1796395860482,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52929,
+      "wall": 1796395860505,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52939,
+      "wall": 1796395860516,
+      "running": true,
+      "title": "Sales Overview",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 52985,
+      "wall": 1796395860561,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53014,
+      "wall": 1796395860591,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53022,
+      "wall": 1796395860599,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 16,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53065,
+      "wall": 1796395860641,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 8,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53073,
+      "wall": 1796395860649,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 8,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53082,
+      "wall": 1796395860659,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 8,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53165,
+      "wall": 1796395860742,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 8,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53245,
+      "wall": 1796395860821,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 3,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53332,
+      "wall": 1796395860909,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 6,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53368,
+      "wall": 1796395860945,
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 6,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53428,
+      "wall": 1796395861005,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53456,
+      "wall": 1796395861032,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53457,
+      "wall": 1796395861033,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53466,
+      "wall": 1796395861042,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53482,
+      "wall": 1796395861059,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53499,
+      "wall": 1796395861075,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53516,
+      "wall": 1796395861092,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53532,
+      "wall": 1796395861109,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53549,
+      "wall": 1796395861125,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    }
+  ],
+  "reduced": [
+    {
+      "time": 53592,
+      "wall": 1796395861168,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53599,
+      "wall": 1796395861175,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53616,
+      "wall": 1796395861192,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53700,
+      "wall": 1796395861276,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53702,
+      "wall": 1796395861279,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53731,
+      "wall": 1796395861307,
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53740,
+      "wall": 1796395861317,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 53809,
+      "wall": 1796395861386,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 53839,
+      "wall": 1796395861416,
+      "phase": "waiting",
+      "running": false,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 53893,
+      "wall": 1796395861469,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 53913,
+      "wall": 1796395861489,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 53920,
+      "wall": 1796395861497,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 53938,
+      "wall": 1796395861514,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 53980,
+      "wall": 1796395861557,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 53983,
+      "wall": 1796395861560,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54004,
+      "wall": 1796395861581,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54040,
+      "wall": 1796395861617,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54052,
+      "wall": 1796395861629,
+      "phase": "waiting",
+      "running": true,
+      "title": "Sales Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54113,
+      "wall": 1796395861689,
+      "phase": "waiting",
+      "running": true,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54148,
+      "wall": 1796395861724,
+      "phase": "waiting",
+      "running": true,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54187,
+      "wall": 1796395861763,
+      "phase": "waiting",
+      "running": true,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54199,
+      "wall": 1796395861775,
+      "phase": "waiting",
+      "running": true,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54207,
+      "wall": 1796395861783,
+      "phase": "waiting",
+      "running": true,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54417,
+      "wall": 1796395861994,
+      "phase": "waiting",
+      "running": true,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54504,
+      "wall": 1796395862080,
+      "phase": "waiting",
+      "running": true,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54669,
+      "wall": 1796395862245,
+      "phase": "waiting",
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54724,
+      "wall": 1796395862300,
+      "phase": "waiting",
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "none",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Sales Analysis",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 54750,
+      "wall": 1796395862326,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54757,
+      "wall": 1796395862334,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54765,
+      "wall": 1796395862341,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54782,
+      "wall": 1796395862358,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54799,
+      "wall": 1796395862375,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54816,
+      "wall": 1796395862393,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54832,
+      "wall": 1796395862408,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54849,
+      "wall": 1796395862426,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54867,
+      "wall": 1796395862443,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    }
+  ],
+  "throttled": [
+    {
+      "time": 54987,
+      "wall": 1796395862564,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 54998,
+      "wall": 1796395862574,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 55001,
+      "wall": 1796395862577,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 55016,
+      "wall": 1796395862592,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 55032,
+      "wall": 1796395862608,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 55175,
+      "wall": 1796395862751,
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 55277,
+      "wall": 1796395862853,
+      "phase": "waiting",
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Product Performance",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 55737,
+      "wall": 1796395863313,
+      "phase": "waiting",
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Product Performance",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 55858,
+      "wall": 1796395863435,
+      "phase": "waiting",
+      "running": false,
+      "title": "Product Performance",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Product Performance",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 56911,
+      "wall": 1796395864487,
+      "phase": "waiting",
+      "running": true,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Product Performance",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 57318,
+      "wall": 1796395864894,
+      "phase": "waiting",
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Product Performance",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 57470,
+      "wall": 1796395865046,
+      "phase": "waiting",
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 0,
+      "frozenTitle": "Product Performance",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": true,
+      "scrollTop": 0,
+      "busy": "true",
+      "overflow": false
+    },
+    {
+      "time": 57642,
+      "wall": 1796395865219,
+      "phase": "revealing",
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Product Performance",
+      "opacity": 1,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57681,
+      "wall": 1796395865257,
+      "phase": "revealing",
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Product Performance",
+      "opacity": 0.183245,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57695,
+      "wall": 1796395865271,
+      "phase": "revealing",
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Product Performance",
+      "opacity": 0.0460991,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57707,
+      "wall": 1796395865284,
+      "phase": "revealing",
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": 1,
+      "snapshotTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": "none",
+      "rippleNodes": 5,
+      "frozenTitle": "Product Performance",
+      "opacity": 0.0212526,
+      "covers": 1,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57818,
+      "wall": 1796395865394,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57825,
+      "wall": 1796395865401,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57834,
+      "wall": 1796395865410,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57850,
+      "wall": 1796395865427,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57867,
+      "wall": 1796395865443,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57883,
+      "wall": 1796395865460,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [
+        {
+          "duration": 280,
+          "delay": 0,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.65"
+            },
+            {
+              "opacity": "0.35"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        },
+        {
+          "duration": 260,
+          "delay": 24,
+          "frames": [
+            {
+              "transform": "translate(433.2px, 322px) scale(0.35)",
+              "opacity": "0"
+            },
+            {
+              "opacity": "0.53"
+            },
+            {
+              "opacity": "0.27"
+            },
+            {
+              "transform": "translate(433.2px, 322px) scale(14.4444)",
+              "opacity": "0"
+            }
+          ]
+        }
+      ],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 5,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57902,
+      "wall": 1796395865478,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57959,
+      "wall": 1796395865535,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57974,
+      "wall": 1796395865550,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 57989,
+      "wall": 1796395865565,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 58047,
+      "wall": 1796395865624,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    },
+    {
+      "time": 58050,
+      "wall": 1796395865626,
+      "running": false,
+      "title": "Geographic Analysis",
+      "snapshotOpacity": null,
+      "snapshotTransform": null,
+      "entrance": [],
+      "markerCount": 0,
+      "loadingLine": null,
+      "rippleNodes": 0,
+      "opacity": null,
+      "covers": 0,
+      "masks": 0,
+      "inert": false,
+      "scrollTop": 0,
+      "busy": null,
+      "overflow": false
+    }
+  ],
+  "credit": {
+    "top": 384.625,
+    "bottom": 855.625,
+    "focused": "Returns & cancellations"
+  }
+}

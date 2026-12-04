@@ -17,5 +17,8 @@ chartCategoricalColors = ["#2759FB", "#717B94"]
 [browser]
 gatherUsageStats = false
 
+[client]
+toolbarMode = "viewer"
+
 [server]
 maxUploadSize = 40

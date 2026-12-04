@@ -1,0 +1,38 @@
+[
+  {
+    "page": "Sales Analysis",
+    "beforeSeconds": 0.659,
+    "afterSeconds": 0.422,
+    "scope": "Single warm AppTest script profile; includes profiler overhead"
+  },
+  {
+    "page": "Product Performance",
+    "beforeSeconds": 0.443,
+    "afterSeconds": 0.294,
+    "scope": "Single warm AppTest script profile; includes profiler overhead"
+  },
+  {
+    "page": "Geographic Analysis",
+    "beforeSeconds": 0.412,
+    "afterSeconds": 0.274,
+    "scope": "Single warm AppTest script profile; includes profiler overhead"
+  },
+  {
+    "page": "Data Explorer",
+    "beforeSeconds": 1.738,
+    "afterSeconds": 0.227,
+    "scope": "Single warm AppTest script profile; includes profiler overhead"
+  },
+  {
+    "page": "Data Quality Center",
+    "beforeSeconds": 3.576,
+    "afterSeconds": 0.446,
+    "scope": "Single warm AppTest script profile; includes profiler overhead"
+  },
+  {
+    "page": "Overview",
+    "beforeSeconds": 0.549,
+    "afterSeconds": 0.553,
+    "scope": "Single warm AppTest script profile; includes profiler overhead"
+  }
+]
