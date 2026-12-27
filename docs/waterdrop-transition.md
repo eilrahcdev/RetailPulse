@@ -2,7 +2,9 @@
 
 Superseded later on 4 December 2026 by the owner's recording-led
 [navigation refinement](navigation-polish.md). The historical implementation
-and checks below describe the earlier clipped reveal.
+and checks below describe the earlier clipped reveal. The follow-up request
+removed that effect on 20 December 2026; see the
+[current smooth page handoff](navigation-transition.md).
 
 Updated 4 December 2026. The installed Animate and Animation Performance skills
 guide this change. The established direction remains a retail analytics

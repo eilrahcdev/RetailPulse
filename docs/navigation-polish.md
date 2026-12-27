@@ -1,5 +1,8 @@
 # RetailPulse navigation refinement
 
+Superseded 20 December 2026 by the [smooth page handoff](navigation-transition.md).
+The ripples described below have been removed.
+
 Updated 4 December 2026 after inspecting the owner's 16.28-second screen
 recording. Animate and Animation Performance guide the motion changes.
 The established ENERGY 2 / RHYTHM 2 / MOTION 2 direction and the owner's

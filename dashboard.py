@@ -7,7 +7,7 @@ import pandas as pd
 import streamlit as st
 
 from src.data_processing import clean_transactions, filter_transactions, quality_summary, read_workbook
-from src.data_quality import quality_evidence
+from src.data_quality import quality_evidence, validate_metrics
 from src.quality_views import data_quality_center
 from src.drilldown_views import clear_drilldown, drilldown_context
 from src.metrics import comparison_is_available, previous_period
@@ -60,6 +60,12 @@ def load_local_workbook(path: str, modified_ns: int):
 @st.cache_data(show_spinner=False, max_entries=1)
 def load_uploaded_workbook(content: bytes):
     return dataset_bundle(read_workbook(content))
+
+
+@st.cache_data(show_spinner=False, max_entries=1)
+def validate_full_source(source_id: tuple, _frame: pd.DataFrame):
+    # Full-workbook validation is invariant across reruns until the source changes.
+    return validate_metrics(_frame)
 
 
 def reset_filters():
@@ -190,7 +196,7 @@ def render_workspace(frame, report, product_options, evidence, source_name, sour
 
     with st.container(key="results"):
         if full_source_audit:
-            data_quality_center(frame, evidence)
+            data_quality_center(frame, evidence, validation=validate_full_source(source_id, frame))
             views.methodology(report)
             source_attribution()
             st.stop()
@@ -210,7 +216,7 @@ def render_workspace(frame, report, product_options, evidence, source_name, sour
         selected = filter_transactions(working, start, end, countries, products)
         previous = None
         previous_start, previous_end = previous_period(start, end)
-        if comparison_is_available(frame, start, end):
+        if page != "Data Explorer" and comparison_is_available(frame, start, end):
             previous = filter_transactions(working, previous_start, previous_end, countries, products)
 
         policy = "Exact repeats excluded" if exclude_duplicates else "Exact repeats retained"

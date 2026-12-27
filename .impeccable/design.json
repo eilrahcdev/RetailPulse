@@ -75,12 +75,7 @@
       {
         "name": "page-fade",
         "value": "180ms",
-        "purpose": "One outgoing viewport crossfades into the live ready destination; immediate for keyboard and reduced motion."
-      },
-      {
-        "name": "waterdrop",
-        "value": "280ms with a 24ms overlapping second ring",
-        "purpose": "Visible water ripples over the ready destination, with a content-area origin and non-scaling SVG strokes."
+        "purpose": "Outgoing viewport fades as the live destination settles upward 5px; immediate for keyboard and reduced motion."
       },
       {
         "name": "skeleton-wave",
@@ -184,7 +179,7 @@
   ],
   "narrative": {
     "northStar": "Molded instrument panel",
-    "overview": "Soft skeuomorphism gives the established retail analytics workspace tactile grouping and clear state feedback. Cool white panels rise from the canvas; fields and plots sit inside it. The navy revenue card carries the strongest depth; quieter panel shadows preserve the hierarchy. The owner's 27 November 2026 dashboard reference sets the material treatment. The Emil Kowalski refinement adds a finite signal tile and consistent press feedback. Native selected rows supply navigation feedback; the 4 December recording led to visible water ripples and a short crossfade without moving loading lines. ENERGY 2 / RHYTHM 2 / MOTION 2 keeps analytical data steady.",
+    "overview": "Soft skeuomorphism gives the established retail analytics workspace tactile grouping and clear state feedback. Cool white panels rise from the canvas; fields and plots sit inside it. The navy revenue card carries the strongest depth; quieter panel shadows preserve the hierarchy. The owner's 27 November 2026 dashboard reference sets the material treatment. The Emil Kowalski refinement adds a finite signal tile and consistent press feedback. Native selected rows supply immediate navigation feedback. A short page crossfade with a subtle upward settle replaces decorative ripple motion. ENERGY 2 / RHYTHM 2 / MOTION 2 keeps analytical data steady.",
     "keyCharacteristics": [
       "Established navy, blue, cyan, violet, and cool white palette.",
       "Upper-left highlights, paired shadows, and recessed data wells.",

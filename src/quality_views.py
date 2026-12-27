@@ -15,7 +15,7 @@ from src.layout import (
 )
 
 
-def data_quality_center(frame, evidence):
+def data_quality_center(frame, evidence, validation=None):
     impact = quality_impact(frame, evidence)
     with st.container(key="kpi_grid"):
         for column, (label, value) in zip(st.columns(KPI_COLUMNS), [
@@ -49,7 +49,7 @@ def data_quality_center(frame, evidence):
 
     with st.container(border=True, key="panel_quality_validation"):
         st.header("Metric validation")
-        validation = validate_metrics(frame)
+        validation = validate_metrics(frame) if validation is None else validation
         if validation["Result"].eq("FAIL").any():
             st.error("A metric consistency check failed. Review the affected classifications and source records before interpreting the totals.")
         st.dataframe(validation, hide_index=True, width="stretch", row_height=ROW_HEIGHT)

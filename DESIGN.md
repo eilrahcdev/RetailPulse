@@ -244,14 +244,14 @@ inside. Keep this radius variation and visible input boundaries.
 - **Page handoff:** `assets/page-flow.js` retains one inert copy of the outgoing
   main viewport while Streamlit streams the destination. The sidebar remains
   available. The outgoing copy stays still and fully legible, with a destination
-  label while data renders. Once ready, it fades over 180ms while two visible
-  water ripples expand inside the content over 280ms, with a 24ms overlap. The
-  native destination is never cloned for the regular reveal. The ripple uses
-  five SVG nodes and transform/opacity, with non-scaling strokes. Sidebar clicks
-  project the origin into the content so the ripple remains visible. Interrupted
-  fades preserve their visible composition as the next outgoing frame. There
-  is no horizontal loading sweep or moving sidebar marker; the selected native
-  navigation row supplies immediate feedback. Cards, chart marks, and rows stay steady.
+  label while data renders. Once ready, the outgoing copy fades over 180ms as
+  the live main viewport settles upward by 5px using opacity and transform.
+  Water ripples, full-page clips, and destination clones are removed. Keyboard
+  and reduced-motion use an immediate handoff. A new navigation completes the
+  current fade before capturing its outgoing page; scroll or resize releases it.
+  The horizontal loading sweep and moving sidebar marker stay removed. The
+  selected native navigation row supplies immediate feedback. Cards, chart marks,
+  and rows stay steady.
   New requests replace the pending destination. Keyboard and reduced-motion
   handoffs remain immediate. Refresh keeps the startup skeleton; same-page
   filtering keeps measured result placeholders. Shared CSS and controllers load

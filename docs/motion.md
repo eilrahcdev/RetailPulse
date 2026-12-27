@@ -1,15 +1,13 @@
 # RetailPulse motion
 
-## Recording-led navigation cleanup, 4 December 2026
+## Smooth page handoff, 20 December 2026
 
-The owner's recording showed an almost invisible waterdrop, a distracting top
-loading sweep, and a sidebar marker trailing the selected row. Both lines and
-the marker's geometry observer are removed. A stable outgoing page fades into
-the live destination over 180ms, with two visible water ripples inside the
-content over 280ms. This removes the full-page clip and second destination clone.
+The water ripple and clipped reveal are removed. The outgoing page fades as the
+live main viewport rises 5px and settles over 180ms. Motion uses opacity and
+transform with the existing ease-out and settle tokens. Keyboard and reduced-
+motion handoffs stay immediate.
 
-See [current behavior and verification](navigation-polish.md). This supersedes
-the clipped waterdrop below. Startup and filter skeletons retain their lifecycle.
+See [current transition behavior](navigation-transition.md).
 
 ## Waterdrop page transition, 4 December 2026
 

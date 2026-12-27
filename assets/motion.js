@@ -45,7 +45,7 @@
     const seen = scenes.has(scene);
     scenes.add(scene);
     if (seen || reducedMotion.matches || root.dataset.rpInput === "keyboard" || document.hidden
-        || mark.closest(".rp-page-cover, .rp-page-ripple") || document.querySelector('.stApp[data-rp-page-phase]')) return;
+        || mark.closest(".rp-page-cover") || document.querySelector('.stApp[data-rp-page-phase]')) return;
 
     mark.querySelectorAll(".rp-signal-bars span").forEach((bar, index) => {
       animate(bar, [
@@ -74,7 +74,7 @@
 
   const observer = new MutationObserver(records => {
     const relevant = records.some(record => [...record.addedNodes].some(node => node.nodeType === Node.ELEMENT_NODE
-      && !node.matches('.rp-page-cover, .rp-page-ripple')
+      && !node.matches('.rp-page-cover')
       && (node.matches(".rp-motion-mark") || node.querySelector(".rp-motion-mark"))));
     if (relevant) schedule();
   });

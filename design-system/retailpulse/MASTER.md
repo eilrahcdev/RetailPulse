@@ -175,9 +175,10 @@ values. They do not introduce another branding accent.
   Charts and KPI numbers do not animate, count up, or loop.
 - Page switches keep a single inert outgoing viewport until the destination
   finishes rendering. The native selected row and a destination label acknowledge
-  the request. A 180ms crossfade reveals the live destination with two visible
-  water ripples over 280ms. No horizontal loading sweep, full-page clip or
-  second destination clone is used. Interrupted fades preserve their composition.
+  the request. A 180ms crossfade reveals the live destination with a subtle 5px
+  upward settle. Water ripples, the horizontal loading sweep, and full-page clips
+  are removed. Interrupted fades finish before the next outgoing snapshot is
+  captured.
   Skeletons use
   one 900ms compositor shimmer, limited to three passes. Keyboard and
   reduced-motion handoffs remain immediate.
